@@ -1,0 +1,19 @@
+{
+  "calls": 2944,
+  "files": {
+    "divergence/MEASUREMENT.md": "eb475eacebaa962292b91ea8f3ff80766b0be60eb9eccfb820e1c8dfd6273a26",
+    "divergence/PROTOCOL.md": "aca8f38955b77f04b7a5857d7415a970d34f8c5a08789beefe2344b740b39e1d",
+    "divergence/execution.py": "375a73ddf6b56033d9c49c6623886ea7f1d0707add3586b00437090146fa9ccb",
+    "divergence/scoring.py": "7c5d991b75a51c7a9d068bbe3486061496996e84144db2fd95a4a83c75cee0e3",
+    "divergence/study.py": "87d6d67549cf998c4425b5912d5905a63d13e5806d68fc54533aa6880c3a2e41",
+    "research/core.py": "09f9fad588d2451d37659931f7a96a27139541e558c36816b26f96d69dcdc133",
+    "research/manifest.json": "9c7ca49ecf5b1241484256fce5dc8db236b1b69cbf75a0a3e798ef94815166bd",
+    "research/model.py": "3c2326e88b264c072ae51a4d17c64d09e45bd1ed51dfde0d8f909e3d5830c332",
+    "research/quant.py": "58bdc316756445a14b1863248b7d20b006d7184f27d35d6b4f603b58543cf405",
+    "research/requirements.lock": "0e783489c1e843cef9fe05a578ff3df870b5865bb8303cb9fdc60482ed13c852",
+    "sprint/design.py": "476a1ca36ab6e23d6d4a9c15acd601060c5d9816d7724045cc3c3a7921f1bda1",
+    "sprint/run.py": "05c49f52c383d4586dcd672cad4622c0c73e50a3d490dfe158381a5799eba41d"
+  },
+  "grid": "2312c4884531a9fe832c68e49b6e8a496cd52d066f1d086ec93284abe520040a",
+  "n": 64
+}
