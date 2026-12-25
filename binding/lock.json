@@ -1,0 +1,22 @@
+{
+  "calls": 5760,
+  "files": {
+    "binding/PROTOCOL.md": "53273f123fc23e6cbbfdf2f779cb9d0b3d38037f2e4b1fe360e79da992a611f6",
+    "binding/design.py": "7ab5975fb26ce34aa5e5a7ea8711d6b9406feb9d3248ee03e01735c69134ad6f",
+    "binding/execution.py": "a16ee7243ee2f90bb47f692252ceddaffc86b8bcb91d5152169d59f893f3b42e",
+    "binding/scoring.py": "5ef9020329bfda0ab557471fd07ae59c924da27b6e795df7f6eacab1668807d3",
+    "divergence/execution.py": "375a73ddf6b56033d9c49c6623886ea7f1d0707add3586b00437090146fa9ccb",
+    "divergence/study.py": "87d6d67549cf998c4425b5912d5905a63d13e5806d68fc54533aa6880c3a2e41",
+    "research/core.py": "09f9fad588d2451d37659931f7a96a27139541e558c36816b26f96d69dcdc133",
+    "research/manifest.json": "9c7ca49ecf5b1241484256fce5dc8db236b1b69cbf75a0a3e798ef94815166bd",
+    "research/model.py": "3c2326e88b264c072ae51a4d17c64d09e45bd1ed51dfde0d8f909e3d5830c332",
+    "research/quant.py": "58bdc316756445a14b1863248b7d20b006d7184f27d35d6b4f603b58543cf405",
+    "research/requirements.lock": "0e783489c1e843cef9fe05a578ff3df870b5865bb8303cb9fdc60482ed13c852",
+    "sprint/analysis.py": "4519bc5581ae3f66cd2806779fedd4e0d262e1dbcd59bf94b2df6e8282c63f17",
+    "sprint/design.py": "476a1ca36ab6e23d6d4a9c15acd601060c5d9816d7724045cc3c3a7921f1bda1",
+    "sprint/measure.py": "e79f5a2c445171cb274818e0c9fa8cbb936cc28842e0edf0ea7d2ed4d347c032",
+    "sprint/run.py": "05c49f52c383d4586dcd672cad4622c0c73e50a3d490dfe158381a5799eba41d"
+  },
+  "grid": "6abe724c87cbce24a91d455f19167d6271af7d2ce701b6b3075c2089bb1f8a68",
+  "n": 96
+}
