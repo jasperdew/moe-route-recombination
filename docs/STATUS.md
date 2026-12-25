@@ -14,6 +14,10 @@ The first decoder could terminate a proposed arithmetic expression at its first 
 
 At the resource pause, 48 controls and 6 of 192 test items had complete records, accounting for 522 of 4,608 planned calls. No interim test effects are reported. The remaining records cannot simply be filled in using a numerically different backend. A port should be validated and analyzed separately.
 
+## Separate pilot completed
+
+The [crossed arithmetic pilot](CROSSED.md) and its follow-ups use a separate design, with actual internal routing interventions and a format diagnostic. Their outcomes are reported separately from the paused series.
+
 ## Phase 2B is a proposal
 
 The adapter was exercised on small random configurations of OLMoE and Qwen3-MoE. No full-size checkpoint of either model was evaluated. The preparation script and cost scenarios are for planning. Throughput figures are hypothetical. No rented GPU is required to verify the released scores. The project includes no automatic deployment or paid workflow.

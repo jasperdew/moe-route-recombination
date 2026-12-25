@@ -6,6 +6,14 @@ Three attempts at the same question can each give a wrong final answer while con
 
 [English research draft](docs/Granite-MoE-research-draft.pdf) · [Nederlands rapport](docs/rapport.md) · [Reproduction guide](docs/REPRODUCE.md) · [Study status](docs/STATUS.md)
 
+## New experiment · December 2026
+
+**The model could repeat both numbers yet fail to add them.** With identical input and output token counts, Granite got 7 of 64 supplied-value presentations right using separate fields and 64 of 64 using an explicit equation. These were eight families of related prompts. The model predicted all numerical digits. This adaptive diagnostic measures the use of supplied values.
+
+In a separate 32-question routing pilot, no pool contained two uniquely complementary correct values. The experiment could not establish spontaneous combination of wrong answers. In a separate replay on three selected sets of wrong answers, a reviewer supplied the relevant quantities. One set passed all source-dependence checks with an explicit equation. One apparent recovery came from two errors canceling each other out.
+
+[Pilot report · PDF](docs/Crossed-arithmetic-pilot.pdf) · [Full results](docs/CROSSED.md) · [Review of earlier cases](docs/SCREEN.md) · [Protocol](benchmark/PROTOCOL.md) · [Recompute results](docs/REPRODUCE.md#crossed-arithmetic-pilot)
+
 ## Initial findings
 
 In this experiment with Granite 3.1 1B-A400M Instruct, **changing expert selection reduced repeated errors, but we found no accuracy gain**. Of 420 GSM8K questions, 343 produced three valid but incorrect answers under the routing intervention.
@@ -34,6 +42,7 @@ The [question-level outcomes](results/phase1.csv) contain no prompts or answers.
 |---|---|---|
 | 1 · Expert routing and synthesis | Completed | [Protocol](research/protocol.md), [sample decision](research/besluit.md), [test results](docs/test.md), [source removals](docs/ablatie.md) |
 | 2A · Complementary intermediate results | Paused before scoring | [Locked protocol](research/fase2/preregistratie.md), [generator](research/fase2/study.py), [analysis](research/fase2/analysis2.py) |
+| Separate arithmetic pilot | Completed | [Results](docs/CROSSED.md), [code](benchmark), [question-level outcomes](results/crossed.json) |
 | 2B · Cross-model feasibility | Prepared only | [Router adapter](research/fase2/cloud/adapter.py), [CPU tests](research/fase2/test_cloud.py), [calibration](research/fase2/cloud/calibrate.py) |
 
 The [literature review](docs/bronnen.md) places the study alongside expert sampling, candidate-free controls and trace synthesis. The [editable manuscript](research/fase2/manuscript/draft.md) is a working draft. No paper has been submitted through this repository.

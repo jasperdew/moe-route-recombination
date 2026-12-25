@@ -41,3 +41,31 @@ export MOE_DEADLINE=$(( $(date +%s) + 21600 ))
 ```
 
 Rerunning inference may yield different timings or tokens across software and hardware. Keep new outputs separate from the released scores. The historical audit script additionally requires original local trace files and raw outputs, so it is not part of the portable verification path.
+
+## Crossed arithmetic pilot
+
+From the repository root, the following commands use only the Python standard library. They validate the frozen source digests, independently rescore the published predictions, check the intervention traces and reproduce the diagnostic tables. The JSON files preserve model predictions and timing. They do not contain the original private run directories.
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 -m benchmark.check_release
+python3 -m benchmark.findings
+```
+
+For optional new inference, first follow the installation instructions above from a fresh clone. Continue from research with Python dependencies and the pinned model cache in place. The command below assumes the root of that clone is the parent of the working directory. The repository itself has no scheduled jobs. No cloud account is required.
+
+```sh
+export PYTHONPATH="$PWD/..:$PWD:$PWD/fase2"
+export OMP_NUM_THREADS=1 HF_HUB_OFFLINE=1 LIMIT=4500
+.venv/bin/python -m benchmark.lock check
+nice -n 19 .venv/bin/python -m benchmark.runner probe runs/probe
+nice -n 19 .venv/bin/python -m benchmark.resume test runs/crossed
+.venv/bin/python -m benchmark.score runs/crossed runs/crossed-summary.json
+nice -n 19 .venv/bin/python -m benchmark.transfer runs/transfer.json
+nice -n 19 .venv/bin/python -m benchmark.format_probe runs/format
+nice -n 19 .venv/bin/python -m benchmark.bridge runs/bridge
+```
+
+The optional commands use MLX on macOS and are separate experiments. They stop if the system memory percentage falls below 45 or the one-minute load exceeds 7.5. Generation is followed by a sleep of three times the measured generation duration. Resume incomplete series in the same folder only with unchanged code and settings. The published run waited for three readings at least 55% free and load below 6 before restarting after a resource pause. Transfer writes a single exclusive result file. The other follow-ups write one complete family at a time. No test-set scores were used to decide when to stop the frozen pilot. The follow-ups were chosen after observing it.
+
+[The four-page report](Crossed-arithmetic-pilot.pdf) is built from [CROSSED.md](CROSSED.md) with `python3 benchmark/render.py` from the repository root. Rendering uses ReportLab and the Georgia and Arial fonts installed on the original Mac. The standard-library outcome checks do not require these dependencies.

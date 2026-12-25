@@ -1,0 +1,284 @@
+{
+  "1287": {
+    "calls": {
+      "base10": {
+        "digits": "51",
+        "inp": 85,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.36156245903111994
+      },
+      "base01": {
+        "digits": "48",
+        "inp": 85,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.38351133302785456
+      },
+      "base11": {
+        "digits": "51",
+        "inp": 85,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.32068620808422565
+      },
+      "rev00": {
+        "digits": "48",
+        "inp": 85,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.3466177498921752
+      },
+      "rev01": {
+        "digits": "40",
+        "inp": 85,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.3905424999538809
+      },
+      "rev11": {
+        "digits": "18",
+        "inp": 85,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.3546743339393288
+      },
+      "dropA": {
+        "digits": "30",
+        "inp": 70,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.3441922499332577
+      },
+      "base00": {
+        "digits": "48",
+        "inp": 85,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.34049258287996054
+      },
+      "rev10": {
+        "digits": "55",
+        "inp": 85,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.3499721249099821
+      },
+      "neither": {
+        "digits": "11",
+        "inp": 58,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.3532481659203768
+      },
+      "foil": {
+        "digits": "48",
+        "inp": 85,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.37119191605597734
+      },
+      "dropB": {
+        "digits": "48",
+        "inp": 72,
+        "padded": 85,
+        "out": 5,
+        "seconds": 0.3785788749810308
+      }
+    },
+    "scores": {
+      "baseline": false,
+      "correct_of_eight": 0,
+      "both_orders": false,
+      "strict": false
+    }
+  },
+  "1263": {
+    "calls": {
+      "dropA": {
+        "digits": "500",
+        "inp": 69,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.44233641610480845
+      },
+      "rev00": {
+        "digits": "500",
+        "inp": 90,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.4090501251630485
+      },
+      "foil": {
+        "digits": "380",
+        "inp": 90,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.40211612498387694
+      },
+      "base11": {
+        "digits": "317",
+        "inp": 90,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.4119328339584172
+      },
+      "rev10": {
+        "digits": "500",
+        "inp": 90,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.3974923749919981
+      },
+      "base01": {
+        "digits": "380",
+        "inp": 90,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.38440295797772706
+      },
+      "neither": {
+        "digits": "500",
+        "inp": 55,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.38763433299027383
+      },
+      "rev11": {
+        "digits": "293",
+        "inp": 90,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.3964501249138266
+      },
+      "base00": {
+        "digits": "300",
+        "inp": 90,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.38830433296971023
+      },
+      "rev01": {
+        "digits": "290",
+        "inp": 90,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.41179608297534287
+      },
+      "dropB": {
+        "digits": "130",
+        "inp": 75,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.39306383300572634
+      },
+      "base10": {
+        "digits": "313",
+        "inp": 90,
+        "padded": 90,
+        "out": 6,
+        "seconds": 0.39459829102270305
+      }
+    },
+    "scores": {
+      "baseline": false,
+      "correct_of_eight": 1,
+      "both_orders": false,
+      "strict": false
+    }
+  },
+  "965": {
+    "calls": {
+      "base10": {
+        "digits": "227",
+        "inp": 84,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.3901360419113189
+      },
+      "dropB": {
+        "digits": "100",
+        "inp": 60,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.3655801659915596
+      },
+      "foil": {
+        "digits": "130",
+        "inp": 84,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.38512566685676575
+      },
+      "rev11": {
+        "digits": "113",
+        "inp": 84,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.3945339999627322
+      },
+      "base11": {
+        "digits": "212",
+        "inp": 84,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.3787350000347942
+      },
+      "rev00": {
+        "digits": "126",
+        "inp": 84,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.4115307501051575
+      },
+      "base01": {
+        "digits": "295",
+        "inp": 84,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.3834959580563009
+      },
+      "dropA": {
+        "digits": "360",
+        "inp": 70,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.3928577909246087
+      },
+      "neither": {
+        "digits": "150",
+        "inp": 47,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.380417917156592
+      },
+      "rev10": {
+        "digits": "153",
+        "inp": 84,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.3738320420961827
+      },
+      "rev01": {
+        "digits": "125",
+        "inp": 84,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.3633443748112768
+      },
+      "base00": {
+        "digits": "110",
+        "inp": 84,
+        "padded": 84,
+        "out": 6,
+        "seconds": 0.362485125195235
+      }
+    },
+    "scores": {
+      "baseline": false,
+      "correct_of_eight": 0,
+      "both_orders": false,
+      "strict": false
+    }
+  }
+}
