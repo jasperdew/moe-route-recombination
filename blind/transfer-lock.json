@@ -1,0 +1,10 @@
+{
+  "base": "b1c4c87ace075d122b458316a1eb65e858b497f39e9bc8ba1f4d01e2b8d06772",
+  "files": {
+    "blind/TRANSFER.md": "c0c0395d904c4eb46c459cea95f30c7d34cc4ec184da344af2bc92ee1ab96caa",
+    "blind/minimind.py": "d6bf2af5053a4833029df2c153357e0e0e649f8a5fa0a50396583f9b41e8815a",
+    "blind/readers.py": "e3f056084ba5c5a7989240e63c89e2af7ed962dd408c3dbedd807398e7bea179",
+    "blind/transfer.py": "f9600547d497c5d70b0158f3e3432502a8576f8881f58b433e8fe94cc60c632d",
+    "external_check/weights.py": "d36173eb8b8a87b24a1c0c4a719b4ee7d72b86b680de537f28b15471db25c82e"
+  }
+}

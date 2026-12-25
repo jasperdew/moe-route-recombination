@@ -1,0 +1,873 @@
+{
+  "combined": {
+    "archived": {
+      "C": 724,
+      "W": 12013,
+      "X": 103
+    },
+    "arms": {
+      "O": {
+        "broad": 336,
+        "clean": 485,
+        "complete": 9,
+        "eligible": 169,
+        "essential": 7,
+        "fresh_also": 2,
+        "hit": 8,
+        "hit_broad": 0,
+        "hit_clean": 1,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 7,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 46,
+        "recovered": 0,
+        "split_any": 21,
+        "split_last": 9,
+        "verified": 0,
+        "www": 535
+      },
+      "P": {
+        "broad": 332,
+        "clean": 497,
+        "complete": 4,
+        "eligible": 166,
+        "essential": 4,
+        "fresh_also": 0,
+        "hit": 6,
+        "hit_broad": 1,
+        "hit_clean": 1,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 5,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 40,
+        "recovered": 0,
+        "split_any": 15,
+        "split_last": 4,
+        "verified": 0,
+        "www": 540
+      },
+      "R": {
+        "broad": 344,
+        "clean": 466,
+        "complete": 8,
+        "eligible": 156,
+        "essential": 7,
+        "fresh_also": 0,
+        "hit": 9,
+        "hit_broad": 0,
+        "hit_clean": 1,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 8,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 52,
+        "recovered": 0,
+        "split_any": 25,
+        "split_last": 9,
+        "verified": 0,
+        "www": 520
+      },
+      "S": {
+        "broad": 4,
+        "clean": 135,
+        "complete": 0,
+        "eligible": 50,
+        "essential": 0,
+        "fresh_also": 0,
+        "hit": 2,
+        "hit_broad": 0,
+        "hit_clean": 1,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 1,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 4,
+        "recovered": 0,
+        "split_any": 0,
+        "split_last": 0,
+        "verified": 0,
+        "www": 139
+      }
+    },
+    "blind": {
+      "both_wrong": 29,
+      "essential": 0,
+      "flag": 38
+    },
+    "calls": {
+      "C": 331,
+      "W": 5544,
+      "X": 95
+    },
+    "eligible": 177,
+    "joint": {
+      "complete": {
+        "both": 3,
+        "n": 486,
+        "neither": 472,
+        "ordinary_only": 6,
+        "routed_only": 5
+      },
+      "eligible": {
+        "both": 154,
+        "n": 486,
+        "neither": 332,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "essential": {
+        "both": 3,
+        "n": 486,
+        "neither": 475,
+        "ordinary_only": 4,
+        "routed_only": 4
+      },
+      "hit": {
+        "both": 2,
+        "n": 486,
+        "neither": 476,
+        "ordinary_only": 4,
+        "routed_only": 4
+      },
+      "hit_broad": {
+        "both": 0,
+        "n": 486,
+        "neither": 486,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_clean": {
+        "both": 0,
+        "n": 486,
+        "neither": 484,
+        "ordinary_only": 1,
+        "routed_only": 1
+      },
+      "hit_split_any": {
+        "both": 0,
+        "n": 486,
+        "neither": 486,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_split_last": {
+        "both": 0,
+        "n": 486,
+        "neither": 486,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "recovered": {
+        "both": 0,
+        "n": 486,
+        "neither": 486,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "split_last": {
+        "both": 4,
+        "n": 486,
+        "neither": 472,
+        "ordinary_only": 5,
+        "routed_only": 5
+      },
+      "verified": {
+        "both": 0,
+        "n": 486,
+        "neither": 486,
+        "ordinary_only": 0,
+        "routed_only": 0
+      }
+    },
+    "n": 630,
+    "oracle": {
+      "all": {
+        "essential": 24,
+        "pair": 627,
+        "verified": 0
+      },
+      "including_fresh": {
+        "essential": 29,
+        "pair": 628,
+        "verified": 0
+      },
+      "ordinary": {
+        "essential": 9,
+        "pair": 598,
+        "verified": 0
+      },
+      "ordinary23": {
+        "essential": 3,
+        "pair": 558,
+        "verified": 0
+      },
+      "routed": {
+        "essential": 9,
+        "pair": 605,
+        "verified": 0
+      },
+      "routed23": {
+        "essential": 2,
+        "pair": 546,
+        "verified": 0
+      }
+    }
+  },
+  "deletion": {
+    "C": 29,
+    "W": 49,
+    "n": 6,
+    "reproduced": 6,
+    "single_any": 6,
+    "single_both": 3,
+    "single_padded": 5,
+    "single_short": 4
+  },
+  "dev": {
+    "archived": {
+      "C": 194,
+      "W": 3071,
+      "X": 35
+    },
+    "arms": {
+      "O": {
+        "broad": 77,
+        "clean": 122,
+        "complete": 2,
+        "eligible": 49,
+        "essential": 1,
+        "fresh_also": 0,
+        "hit": 1,
+        "hit_broad": 0,
+        "hit_clean": 0,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 1,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 4,
+        "recovered": 0,
+        "split_any": 5,
+        "split_last": 2,
+        "verified": 0,
+        "www": 126
+      },
+      "P": {
+        "broad": 81,
+        "clean": 125,
+        "complete": 0,
+        "eligible": 48,
+        "essential": 0,
+        "fresh_also": 0,
+        "hit": 1,
+        "hit_broad": 1,
+        "hit_clean": 1,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 0,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 5,
+        "recovered": 0,
+        "split_any": 4,
+        "split_last": 0,
+        "verified": 0,
+        "www": 130
+      },
+      "R": {
+        "broad": 89,
+        "clean": 118,
+        "complete": 2,
+        "eligible": 46,
+        "essential": 2,
+        "fresh_also": 0,
+        "hit": 1,
+        "hit_broad": 0,
+        "hit_clean": 0,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 1,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 7,
+        "recovered": 0,
+        "split_any": 4,
+        "split_last": 2,
+        "verified": 0,
+        "www": 125
+      },
+      "S": {
+        "broad": 4,
+        "clean": 135,
+        "complete": 0,
+        "eligible": 50,
+        "essential": 0,
+        "fresh_also": 0,
+        "hit": 2,
+        "hit_broad": 0,
+        "hit_clean": 1,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 1,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 4,
+        "recovered": 0,
+        "split_any": 0,
+        "split_last": 0,
+        "verified": 0,
+        "www": 139
+      }
+    },
+    "blind": {
+      "both_wrong": 9,
+      "essential": 0,
+      "flag": 10
+    },
+    "calls": {
+      "C": 92,
+      "W": 1525,
+      "X": 33
+    },
+    "eligible": 52,
+    "joint": {
+      "complete": {
+        "both": 0,
+        "n": 117,
+        "neither": 113,
+        "ordinary_only": 2,
+        "routed_only": 2
+      },
+      "eligible": {
+        "both": 46,
+        "n": 117,
+        "neither": 71,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "essential": {
+        "both": 0,
+        "n": 117,
+        "neither": 114,
+        "ordinary_only": 1,
+        "routed_only": 2
+      },
+      "hit": {
+        "both": 1,
+        "n": 117,
+        "neither": 116,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_broad": {
+        "both": 0,
+        "n": 117,
+        "neither": 117,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_clean": {
+        "both": 0,
+        "n": 117,
+        "neither": 117,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_split_any": {
+        "both": 0,
+        "n": 117,
+        "neither": 117,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_split_last": {
+        "both": 0,
+        "n": 117,
+        "neither": 117,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "recovered": {
+        "both": 0,
+        "n": 117,
+        "neither": 117,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "split_last": {
+        "both": 0,
+        "n": 117,
+        "neither": 113,
+        "ordinary_only": 2,
+        "routed_only": 2
+      },
+      "verified": {
+        "both": 0,
+        "n": 117,
+        "neither": 117,
+        "ordinary_only": 0,
+        "routed_only": 0
+      }
+    },
+    "n": 150,
+    "oracle": {
+      "all": {
+        "essential": 5,
+        "pair": 149,
+        "verified": 0
+      },
+      "including_fresh": {
+        "essential": 8,
+        "pair": 149,
+        "verified": 0
+      },
+      "ordinary": {
+        "essential": 2,
+        "pair": 141,
+        "verified": 0
+      },
+      "ordinary23": {
+        "essential": 2,
+        "pair": 132,
+        "verified": 0
+      },
+      "routed": {
+        "essential": 3,
+        "pair": 142,
+        "verified": 0
+      },
+      "routed23": {
+        "essential": 1,
+        "pair": 132,
+        "verified": 0
+      }
+    }
+  },
+  "format_development": {
+    "C": 1,
+    "W": 18,
+    "X": 13,
+    "essential": 0,
+    "n": 8,
+    "pair": 6,
+    "verified": 0
+  },
+  "pilot": {
+    "archived": {
+      "C": 61,
+      "W": 1069,
+      "X": 10
+    },
+    "arms": {
+      "O": {
+        "broad": 25,
+        "clean": 42,
+        "complete": 1,
+        "eligible": 16,
+        "essential": 1,
+        "fresh_also": 1,
+        "hit": 1,
+        "hit_broad": 0,
+        "hit_clean": 0,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 1,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 8,
+        "recovered": 0,
+        "split_any": 1,
+        "split_last": 1,
+        "verified": 0,
+        "www": 50
+      },
+      "P": {
+        "broad": 26,
+        "clean": 43,
+        "complete": 0,
+        "eligible": 16,
+        "essential": 0,
+        "fresh_also": 0,
+        "hit": 1,
+        "hit_broad": 0,
+        "hit_clean": 0,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 1,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 7,
+        "recovered": 0,
+        "split_any": 1,
+        "split_last": 0,
+        "verified": 0,
+        "www": 50
+      },
+      "R": {
+        "broad": 31,
+        "clean": 44,
+        "complete": 1,
+        "eligible": 16,
+        "essential": 1,
+        "fresh_also": 0,
+        "hit": 2,
+        "hit_broad": 0,
+        "hit_clean": 0,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 2,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 8,
+        "recovered": 0,
+        "split_any": 3,
+        "split_last": 1,
+        "verified": 0,
+        "www": 52
+      },
+      "S": {}
+    },
+    "blind": {
+      "both_wrong": 2,
+      "essential": 0,
+      "flag": 2
+    },
+    "calls": {
+      "C": 24,
+      "W": 506,
+      "X": 10
+    },
+    "eligible": 17,
+    "joint": {
+      "complete": {
+        "both": 1,
+        "n": 46,
+        "neither": 45,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "eligible": {
+        "both": 15,
+        "n": 46,
+        "neither": 31,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "essential": {
+        "both": 1,
+        "n": 46,
+        "neither": 45,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit": {
+        "both": 0,
+        "n": 46,
+        "neither": 45,
+        "ordinary_only": 0,
+        "routed_only": 1
+      },
+      "hit_broad": {
+        "both": 0,
+        "n": 46,
+        "neither": 46,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_clean": {
+        "both": 0,
+        "n": 46,
+        "neither": 46,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_split_any": {
+        "both": 0,
+        "n": 46,
+        "neither": 46,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_split_last": {
+        "both": 0,
+        "n": 46,
+        "neither": 46,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "recovered": {
+        "both": 0,
+        "n": 46,
+        "neither": 46,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "split_last": {
+        "both": 1,
+        "n": 46,
+        "neither": 45,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "verified": {
+        "both": 0,
+        "n": 46,
+        "neither": 46,
+        "ordinary_only": 0,
+        "routed_only": 0
+      }
+    },
+    "n": 60,
+    "oracle": {
+      "all": {
+        "essential": 1,
+        "pair": 60,
+        "verified": 0
+      },
+      "including_fresh": {
+        "essential": 1,
+        "pair": 60,
+        "verified": 0
+      },
+      "ordinary": {
+        "essential": 1,
+        "pair": 59,
+        "verified": 0
+      },
+      "ordinary23": {
+        "essential": 0,
+        "pair": 51,
+        "verified": 0
+      },
+      "routed": {
+        "essential": 1,
+        "pair": 59,
+        "verified": 0
+      },
+      "routed23": {
+        "essential": 0,
+        "pair": 53,
+        "verified": 0
+      }
+    }
+  },
+  "test": {
+    "archived": {
+      "C": 469,
+      "W": 7873,
+      "X": 58
+    },
+    "arms": {
+      "O": {
+        "broad": 234,
+        "clean": 321,
+        "complete": 6,
+        "eligible": 104,
+        "essential": 5,
+        "fresh_also": 1,
+        "hit": 6,
+        "hit_broad": 0,
+        "hit_clean": 1,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 5,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 34,
+        "recovered": 0,
+        "split_any": 15,
+        "split_last": 6,
+        "verified": 0,
+        "www": 359
+      },
+      "P": {
+        "broad": 225,
+        "clean": 329,
+        "complete": 4,
+        "eligible": 102,
+        "essential": 4,
+        "fresh_also": 0,
+        "hit": 4,
+        "hit_broad": 0,
+        "hit_clean": 0,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 4,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 28,
+        "recovered": 0,
+        "split_any": 10,
+        "split_last": 4,
+        "verified": 0,
+        "www": 360
+      },
+      "R": {
+        "broad": 224,
+        "clean": 304,
+        "complete": 5,
+        "eligible": 94,
+        "essential": 4,
+        "fresh_also": 0,
+        "hit": 6,
+        "hit_broad": 0,
+        "hit_clean": 1,
+        "hit_complete": 0,
+        "hit_essential": 0,
+        "hit_leak": 5,
+        "hit_split_any": 0,
+        "hit_split_last": 0,
+        "hit_verified": 0,
+        "leak": 37,
+        "recovered": 0,
+        "split_any": 18,
+        "split_last": 6,
+        "verified": 0,
+        "www": 343
+      },
+      "S": {}
+    },
+    "blind": {
+      "both_wrong": 18,
+      "essential": 0,
+      "flag": 26
+    },
+    "calls": {
+      "C": 215,
+      "W": 3513,
+      "X": 52
+    },
+    "eligible": 108,
+    "joint": {
+      "complete": {
+        "both": 2,
+        "n": 323,
+        "neither": 314,
+        "ordinary_only": 4,
+        "routed_only": 3
+      },
+      "eligible": {
+        "both": 93,
+        "n": 323,
+        "neither": 230,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "essential": {
+        "both": 2,
+        "n": 323,
+        "neither": 316,
+        "ordinary_only": 3,
+        "routed_only": 2
+      },
+      "hit": {
+        "both": 1,
+        "n": 323,
+        "neither": 315,
+        "ordinary_only": 4,
+        "routed_only": 3
+      },
+      "hit_broad": {
+        "both": 0,
+        "n": 323,
+        "neither": 323,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_clean": {
+        "both": 0,
+        "n": 323,
+        "neither": 321,
+        "ordinary_only": 1,
+        "routed_only": 1
+      },
+      "hit_split_any": {
+        "both": 0,
+        "n": 323,
+        "neither": 323,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "hit_split_last": {
+        "both": 0,
+        "n": 323,
+        "neither": 323,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "recovered": {
+        "both": 0,
+        "n": 323,
+        "neither": 323,
+        "ordinary_only": 0,
+        "routed_only": 0
+      },
+      "split_last": {
+        "both": 3,
+        "n": 323,
+        "neither": 314,
+        "ordinary_only": 3,
+        "routed_only": 3
+      },
+      "verified": {
+        "both": 0,
+        "n": 323,
+        "neither": 323,
+        "ordinary_only": 0,
+        "routed_only": 0
+      }
+    },
+    "n": 420,
+    "oracle": {
+      "all": {
+        "essential": 18,
+        "pair": 418,
+        "verified": 0
+      },
+      "including_fresh": {
+        "essential": 20,
+        "pair": 419,
+        "verified": 0
+      },
+      "ordinary": {
+        "essential": 6,
+        "pair": 398,
+        "verified": 0
+      },
+      "ordinary23": {
+        "essential": 1,
+        "pair": 375,
+        "verified": 0
+      },
+      "routed": {
+        "essential": 5,
+        "pair": 404,
+        "verified": 0
+      },
+      "routed23": {
+        "essential": 1,
+        "pair": 361,
+        "verified": 0
+      }
+    }
+  }
+}
