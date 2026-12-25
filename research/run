@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+export HF_HOME="$PWD/cache/hf" HF_HUB_OFFLINE=1 OMP_NUM_THREADS=1 UV_CACHE_DIR="$PWD/cache/uv"
+py=.venv/bin/python
+case "$1" in
+ setup) uv venv --python 3.12.16 .venv; uv pip install -r requirements.lock; "$py" fetch.py; "$py" experiment.py prepare;;
+ check) "$py" guard.py check.py torch; "$py" guard.py check.py mlx; "$py" guard.py qcheck.py; "$py" guard.py fastcheck.py; "$py" guard.py timing.py; "$py" -m unittest discover -v;;
+ smoke) "$py" guard.py experiment.py smoke 12;;
+ pilot) "$py" guard.py experiment.py pilot 60;;
+ dev) "$py" guard.py experiment.py dev 150 --seq;;
+ positive) "$py" guard.py diagnostics.py positive;;
+ lock) "$py" budget.py lock 420;;
+ evaluate) "$py" budget.py evaluate;;
+ analyse) shift; "$py" stats.py "$@"; for s in "$@";do "$py" methods.py "$s" > "logs/${s}_methods"; done;;
+ report) shift; "$py" reporting.py "$@";;
+ *) echo 'setup | check | smoke | pilot | dev | positive | lock | evaluate | analyse STAGE... | report STAGE...';exit 2;;
+esac

@@ -1,0 +1,7 @@
+id,group,ordinary,routed,fresh,ordinary_parts,routed_parts,routed_full
+A,1,WWW,WWW,0,0,1,0
+B,1,CWW,WWW,0,1,1,1
+C,2,WWW,WWW,1,0,0,0
+D,3,WWC,WWW,0,1,0,0
+E,4,WWW,XWW,0,0,1,0
+F,5,WCC,CCW,1,1,1,1

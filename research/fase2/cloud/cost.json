@@ -1,0 +1,115 @@
+{
+  "scenarios": [
+    {
+      "provider": "runpod",
+      "n_per_task": 60,
+      "calls_per_model": 4440,
+      "speed_factor": 2,
+      "model_hours": [
+        4.6866666666666665,
+        10.465714285714286
+      ],
+      "hours": 19.152380952380952,
+      "usd": 55.743923026744945,
+      "fx": 1.0695,
+      "euros": 52.12148015590925,
+      "illustration_21pct": 63.0669909886502
+    },
+    {
+      "provider": "runpod",
+      "n_per_task": 60,
+      "calls_per_model": 4440,
+      "speed_factor": 1,
+      "model_hours": [
+        9.373333333333333,
+        20.931428571428572
+      ],
+      "hours": 34.304761904761904,
+      "usd": 99.84565427266797,
+      "fx": 1.0695,
+      "euros": 93.35732049805328,
+      "illustration_21pct": 112.96235780264446
+    },
+    {
+      "provider": "runpod",
+      "n_per_task": 60,
+      "calls_per_model": 4440,
+      "speed_factor": 0.5,
+      "model_hours": [
+        18.746666666666666,
+        41.862857142857145
+      ],
+      "hours": 64.60952380952381,
+      "usd": 188.04911676451403,
+      "fx": 1.0695,
+      "euros": 175.82900118234133,
+      "illustration_21pct": 212.753091430633
+    },
+    {
+      "provider": "runpod",
+      "n_per_task": 600,
+      "calls_per_model": 44400,
+      "speed_factor": 2,
+      "model_hours": [
+        46.86666666666667,
+        104.65714285714286
+      ],
+      "hours": 155.52380952380952,
+      "usd": 452.6595042400522,
+      "fx": 1.0695,
+      "euros": 423.2440432352054,
+      "illustration_21pct": 512.1252923145986
+    },
+    {
+      "provider": "runpod",
+      "n_per_task": 600,
+      "calls_per_model": 44400,
+      "speed_factor": 1,
+      "model_hours": [
+        93.73333333333333,
+        209.31428571428572
+      ],
+      "hours": 307.04761904761904,
+      "usd": 893.6768166992824,
+      "fx": 1.0695,
+      "euros": 835.6024466566456,
+      "illustration_21pct": 1011.0789604545413
+    },
+    {
+      "provider": "runpod",
+      "n_per_task": 600,
+      "calls_per_model": 44400,
+      "speed_factor": 0.5,
+      "model_hours": [
+        187.46666666666667,
+        418.62857142857143
+      ],
+      "hours": 610.0952380952381,
+      "usd": 1775.7114416177428,
+      "fx": 1.0695,
+      "euros": 1660.319253499526,
+      "illustration_21pct": 2008.9862967344266
+    },
+    {
+      "provider": "lambda",
+      "n_per_task": 600,
+      "calls_per_model": 44400,
+      "speed_factor": 1,
+      "model_hours": [
+        93.73333333333333,
+        209.31428571428572
+      ],
+      "hours": 307.04761904761904,
+      "usd": 1163.7104761904761,
+      "fx": 1.0695,
+      "euros": 1088.088336783989,
+      "illustration_21pct": 1316.5868875086267
+    }
+  ],
+  "power": {
+    "0.05": 155,
+    "0.1": 312,
+    "0.2": 626,
+    "0.3": 940
+  }
+}

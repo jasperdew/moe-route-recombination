@@ -1,0 +1,11 @@
+{
+  "id": "allenai/OLMoE-1B-7B-0125-Instruct",
+  "sha": "b89a7c4bc24fb9e55ce2543c9458ce0ca5c4650e",
+  "safetensors": {
+    "parameters": {
+      "BF16": 6919161856
+    },
+    "total": 6919161856,
+    "totalFileSize": 13839009174
+  }
+}

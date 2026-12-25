@@ -1,0 +1,11 @@
+{
+  "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+  "sha": "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe",
+  "safetensors": {
+    "parameters": {
+      "BF16": 30532122624
+    },
+    "total": 30532122624,
+    "totalFileSize": 61068275414
+  }
+}

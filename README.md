@@ -1,0 +1,39 @@
+# Can three wrong answers lead to a correct one?
+
+**A controlled experiment in expert routing and recombination within one frozen Mixture-of-Experts model.**
+
+Three attempts at the same question can each give a wrong final answer while containing useful intermediate results. Can a fourth attempt combine them? We compare access to those notes with a fresh attempt on the same question. We also compare deliberately varied expert routes with ordinary sampling.
+
+[English research draft](docs/Granite-MoE-research-draft.pdf) · [Nederlands rapport](docs/rapport.md) · [Reproduction guide](docs/REPRODUCE.md) · [Study status](docs/STATUS.md)
+
+## Initial findings
+
+In this experiment with Granite 3.1 1B-A400M Instruct, **changing expert selection reduced repeated errors, but we found no accuracy gain**. Of 420 GSM8K questions, 343 produced three valid but incorrect answers under the routing intervention.
+
+| Paired comparison | Questions | Routed synthesis | Comparator | Difference | Exact p |
+|---|---:|---:|---:|---:|---:|
+| Notes vs a fresh attempt, all three wrong | 343 | 6 | 10 | −1.17 pp | .4545 |
+| Routed vs ordinary notes, all questions | 420 | 31 | 33 | −0.48 pp | .8506 |
+
+Counts are correct final answers. The first comparison had only 16 discordant pairs. The six recoveries do not establish that several sources were necessary. In five cases, the correct number was already visible somewhere in the notes. These findings are specific to one model, task and decoding setup.
+
+## Verify the numbers
+
+Python 3.10 or later is sufficient. No GPU, downloads, credentials or extra packages are needed.
+
+```sh
+python3 verify.py
+python3 -m unittest discover -s tests -v
+```
+
+The [question-level outcomes](results/phase1.csv) contain no prompts or answers. The check recomputes paired tables and exact McNemar tests, then checks them against an [independent re-scoring of the same observations](research/fase2/results/audit.json).
+
+## Research map
+
+| Study | Status | Materials |
+|---|---|---|
+| 1 · Expert routing and synthesis | Completed | [Protocol](research/protocol.md), [sample decision](research/besluit.md), [test results](docs/test.md), [source removals](docs/ablatie.md) |
+| 2A · Complementary intermediate results | Paused before scoring | [Locked protocol](research/fase2/preregistratie.md), [generator](research/fase2/study.py), [analysis](research/fase2/analysis2.py) |
+| 2B · Cross-model feasibility | Prepared only | [Router adapter](research/fase2/cloud/adapter.py), [CPU tests](research/fase2/test_cloud.py), [calibration](research/fase2/cloud/calibrate.py) |
+
+The [literature review](docs/bronnen.md) places the study alongside expert sampling, candidate-free controls and trace synthesis. The [editable manuscript](research/fase2/manuscript/draft.md) is a working draft. No paper has been submitted through this repository.

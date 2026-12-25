@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-25T07:26:40.570697+00:00",
+  "files": {
+    "fase2/design.py": "66db5671dcdc57855c22ba5cc76723cd2947337fa842007c96ef8a5e8c2fb40c",
+    "fase2/study.py": "fb8c75e7f8ba28178264283b14beea7fa7606c1eb592a9887f6c039ed7015455",
+    "fase2/finalform.py": "193b6546144f2f432b6d356c508e5d9168d6ccd5cfaa4f3089b2d60ce2292f45",
+    "fase2/decode2.py": "8cd0ae243b532f644523d77daaadd2d47193e1e7088fbd28010ef81ae4f19765",
+    "fase2/analysis2.py": "29b90e7304280fc33e432cb33f8772d430e94cb7f82de34e462cbcfc347adfeb",
+    "fase2/preregistratie.md": "f58027e693c3b2b9498243995f66f3f1aff1a7bce386df4d8aeeef6181dbe750",
+    "fase2/data/test.json": "5be3b39e0dc68de02ecae87f3ad6a4c0d168f222d8b23c606b0d4acfa5cd2905",
+    "fase2/data/control.json": "6833c53f879b8b6c2328b6081910c09c60257d989769e5c197fc6069b4c54809",
+    "fase2/data/keys.json": "717eab281c20ad1fef0efea1bbeb3ec0e52fc6f94c5fbe35c3082710fd0537b1",
+    "core.py": "09f9fad588d2451d37659931f7a96a27139541e558c36816b26f96d69dcdc133",
+    "structured.py": "1fa8ef3ed1d9da7142711293eccc21ff3ff812b44075b8ed3bb4d9911b4c6d1b",
+    "experiment.py": "7a5b533025d67c257c5e12ef00db7c3320bf44de1abd943a020196b58d7e1733",
+    "quant.py": "58bdc316756445a14b1863248b7d20b006d7184f27d35d6b4f603b58543cf405",
+    "model.py": "3c2326e88b264c072ae51a4d17c64d09e45bd1ed51dfde0d8f909e3d5830c332",
+    "requirements.lock": "0e783489c1e843cef9fe05a578ff3df870b5865bb8303cb9fdc60482ed13c852",
+    "manifest.json": "9c7ca49ecf5b1241484256fce5dc8db236b1b69cbf75a0a3e798ef94815166bd"
+  },
+  "n": 192,
+  "controls": 48,
+  "seed": 250126,
+  "draws": 10000
+}
