@@ -1,0 +1,5 @@
+# Post-result routing control with the dense reader
+
+Motivation. The 17 versus 1 strict result with Qwen downstream compares layouts on targeted Granite estimates. It provides no information about whether the upstream router helped that reader. Repeat all 1,152 Qwen readouts on the 96 pre-existing ordinary Granite pairs. Use the same frozen code, inputs apart from estimates, token widths, readout seeds, ordering and calibration. This additional control was chosen after observing targeted readouts. It is exploratory. The earlier criterion for cross-model support is unchanged.
+
+Compare targeted against ordinary on the same 96 questions. Report exact triples in the forward field condition and clean strict field recovery. Give paired wins and losses and report source opportunities. Attribute no routing gain on the basis of differing conditional success alone. Count the two Granite candidates in both logical chains. Stop here regardless of outcome. This test does not involve new candidate generation or a new format.

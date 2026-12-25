@@ -22,22 +22,23 @@ else:
 ROOT, sha, require = sa.ROOT, sa.sha, sa.require
 
 
-def locked():
+def locked(arm='target'):
     ca.locked()
     da.locked()
-    spec = json.loads((ROOT/"external_check/lock-transfer.json").read_text())
-    files = ("confirmation/lock.json","external_check/lock.json","external_check/TRANSFER.md",
-             "external_check/transfer.py")
+    label = "transfer" if arm=="target" else "ordinary"
+    spec = json.loads((ROOT/f"external_check/lock-{label}.json").read_text())
+    files = ("confirmation/lock.json","external_check/lock.json",f"external_check/{label.upper()}.md",
+             f"external_check/{label}.py")
     require(spec["calls"]==1152 and spec["grid"]==sha(ca.questions()),"Target sample mismatch")
     require(spec["files"]=={k:sha((ROOT/k).read_bytes()) for k in files}, "Source changed")
     return sha(spec)
 
 
-def sources(path):
+def sources(path,arm='target'):
     data = json.loads(path.read_text())
     ca.audit(data)
     db = {(r["q"],r["name"]):tuple(map(int,r["row"]["text"].split())) for r in data["entries"]}
-    return {q["id"]:[db[q["id"],f"target-{i}"] for i in range(2)] for q in ca.questions()}
+    return {q["id"]:[db[q["id"],f"{arm}-{i}"] for i in range(2)] for q in ca.questions()}
 
 
 def jobs(pairs):
@@ -45,8 +46,8 @@ def jobs(pairs):
                  prompt=ca.prompt(q,pairs[q["id"]],mode)) for q in ca.questions() for mode in ca.READS]
 
 
-def audit(data,pairs):
-    spec = locked()
+def audit(data,pairs,arm='target',details=False):
+    spec = locked(arm) if arm!='target' else locked()
     grid = jobs(pairs)
     require(len(pairs)==96 and len(grid)==1152 and data["version"]==spec and data["grid"]==sha(grid),
             "Wrong data version, selection, candidates or prompts")
@@ -89,7 +90,7 @@ def audit(data,pairs):
     totals = {k:sum(r[k] for r in scores) for k in scores[0]}
     contrasts = {k:sa.paired([r["field_"+k] for r in scores],[r["row_"+k] for r in scores])
                  for k in ("clean_strict","strict","exact")}
-    return dict(cost=cost,totals=totals,contrasts=contrasts)
+    return scores if details else dict(cost=cost,totals=totals,contrasts=contrasts)
 
 
 def presentation(r,ab):
