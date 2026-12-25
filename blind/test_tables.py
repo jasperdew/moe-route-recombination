@@ -33,3 +33,7 @@ class Analysis(unittest.TestCase):
   p=distribution([0,2,9])
   self.assertEqual(len(p),4)
   for a,b in zip(p,[0,7/9,2/9,0]):self.assertAlmostEqual(a,b)
+ def test_single(self):
+  q=draw(1)[0];g=truth(q);bad='11' if g!='11' else '22'
+  z=single_summary([(q,{'o0':g,'o1':bad,'o2':bad,'F':g,'U':bad}, {})])
+  self.assertEqual(z,[1,0,0,1,0])

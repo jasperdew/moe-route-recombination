@@ -1,6 +1,8 @@
 """Generate the research note from Markdown. Run from repository root on macOS."""
 from pathlib import Path
-import html,re,json
+import html,re,json,sys,os
+blind="--blind" in sys.argv
+if blind:os.environ["SOURCE_DATE_EPOCH"]="1798243200"
 from urllib.parse import urljoin
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.colors import HexColor
@@ -12,13 +14,13 @@ from reportlab.lib.pagesizes import A4
 D=Path('docs')
 for font,name in [('Serif','Georgia'),('Heading','Arial Bold'),('Sans','Arial')]:
  pdfmetrics.registerFont(TTFont(font,'/System/Library/Fonts/Supplemental/'+name+'.ttf'))
-C=Canvas(str(D/'Evidence-from-wrong-answers.pdf'),pagesize=A4)
+C=Canvas(str(D/('Blind-recombination.pdf' if blind else 'Evidence-from-wrong-answers.pdf')),pagesize=A4,invariant=1 if blind else None)
 ink='#142F3D';sea='#00645B';rust='#B34720';light='#E8F0EF';muted='#465D69';line='#C7D6D6'
 url='https://github.com/jasperdew/moe-route-recombination/blob/main/docs/'
-C.setTitle('When two wrong answers contain the right numbers')
+C.setTitle('When three wrong answers contain the right parts' if blind else 'When two wrong answers contain the right numbers')
 C.setAuthor('MoE route recombination research project')
 C.setCreator('ReportLab · Open research draft')
-C.setSubject('Expert routing, cross-source arithmetic and answer boundaries')
+C.setSubject('Blind recombination, expert routing and matched controls' if blind else 'Expert routing, cross-source arithmetic and answer boundaries')
 def rule(x,y,u,v,col=line,w=.7):
  C.setStrokeColor(HexColor(col));C.setLineWidth(w);C.line(x,y,u,v)
 def text(x,y,s,font='Sans',n=9,col=ink,right=False):
@@ -62,11 +64,29 @@ def chart():
   y-=21
  y-=16
  paragraph('Read the two columns at the same maximum allowance per format. Completed field answers often used eight more positions than equations. Each continuation used its existing cache.', 'Sans',9.2,12.5,muted,15)
+def strata():
+ global y
+ text(50,y-10,'Where the eight extra answers came from','Heading',11)
+ text(545,y-10,'Granite     /     paired tasks','Sans',9,muted,True)
+ y-=34
+ for x,label,col in [(195,'Favours hidden',rust),(380,'Favours shown',sea)]:
+  text(x,y,label,'Heading',8.8,col)
+ rule(318,y-5,318,y-90)
+ for label,won,lost in [('Full answer present',15,3),('Parts split',3,0),('A part absent',3,10)]:
+  y-=25
+  text(50,y,label,'Sans',9.5)
+  box(318-lost*11,y-1.5,lost*11,10,rust)
+  box(318,y-1.5,won*11,10,sea)
+  text(311-lost*11,y,str(lost),'Heading',9,rust,True)
+  text(325+won*11,y,str(won),'Heading',9,sea)
+ y-=23
+ paragraph('Each bar counts tasks solved by only one side. Showing proposals gained 12 net answers when the complete answer was present, gained three when the parts were split and lost seven when a required part was missing.', 'Sans',9.2,12.5,muted,15)
+
 def draw(i,page,n):
  global y
  y=750
  text(50,793,'LANGUAGE MODELS     /     EXPERIMENTAL REPORT','Heading',8.4,sea)
- text(545,793,'25 DECEMBER 2026     •     WORKING PAPER','Heading',8.3,muted,True)
+ text(545,793,'26 DECEMBER 2026     •     WORKING PAPER' if blind else '25 DECEMBER 2026     •     WORKING PAPER','Heading',8.3,muted,True)
  rule(50,780,545,780);rule(50,58,545,58)
  text(50,39,'MoE route recombination     /     Open research draft','Sans',8.8,muted)
  C.linkURL(urljoin(url,'../'),(50,32,280,50),relative=0)
@@ -79,10 +99,11 @@ def draw(i,page,n):
   elif s.startswith('### '):paragraph(s[4:],'Heading',12.3,16,sea,6)
   elif s.startswith('|'):table(s)
   elif s=='<!-- CHART -->':chart()
+  elif s=='<!-- STRATA -->':strata()
   elif s.startswith('> '):paragraph(s[2:],'Sans',12.2,16.3,sea,14)
   else:paragraph(s)
  print(i,round(y,1));assert y>=57
  C.showPage()
-pages=(D/'EXPERIMENTS.md').read_text().strip().split('\n---\n')
+pages=(D/('BLIND.md' if blind else 'EXPERIMENTS.md')).read_text().strip().split('\n---\n')
 for i,page in enumerate(pages,1):draw(i,page,len(pages))
 C.save()

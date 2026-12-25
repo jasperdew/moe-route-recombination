@@ -6,7 +6,19 @@ Three attempts at the same question can each give a wrong final answer while con
 
 [English research draft](docs/Granite-MoE-research-draft.pdf) · [Nederlands rapport](docs/rapport.md) · [Reproduction guide](docs/REPRODUCE.md) · [Study status](docs/STATUS.md)
 
-## What survived a stronger test?
+## Latest result · 26 December 2026
+
+**The apparent gain came from questions with a complete correct proposal.** On 384 new two-part tasks without reliability hints, Granite answered 27 correctly with routed proposals visible and 19 with them masked (paired p = .229). On the 330 tasks where all proposals were wrong, that comparison reversed to six versus ten. Thirty pools contained both correct parts in separate wrong answers. Three recoveries disappeared when the order was reversed. Internal expert membership changed at 99.55% of targeted layer positions.
+
+With its own proposals Qwen scored 69 versus 46 masked. All 69 successes had a complete solution among the proposals. A three-call component vote yielded 83. MiniMind failed the copying threshold and provides a technical router check only. These observations concern small checkpoints on a restricted two-digit task.
+
+[English paper](docs/Blind-recombination.pdf) · [Nederlands overzicht](docs/BLIND-NL.md) · [Tables](docs/BLIND-TABLES.md) · [Protocols and reproduction](docs/REPRODUCE-BLIND.md) · [Previous natural-language audit](natural/README.md)
+
+```sh
+python3 paper/verify_blind.py
+```
+
+## Earlier tests with explicit reliability cues
 
 **Two wrong attempts sometimes supplied different indispensable values.** On 96 new arithmetic problems, the same Granite model recovered six exact solutions with both source orders and loss of the answer after deleting either source. Five also passed four targeted edits. Ordinary routing recovered seven. The task explicitly said to prefer estimates from shorter calculations, which were always correct. A deterministic rule solved all 96.
 

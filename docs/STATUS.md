@@ -1,8 +1,12 @@
 # Study status
 
-## Completed follow-ups
+## Blinded answer components · 26 December 2026
 
-The [new report](EXPERIMENTS.md) covers the template confirmation, one-token conflicts, two-view errors, response labels, source layout and a second downstream model. The [Dutch summary](DAGRESULTATEN.md) separates the three research questions. The earlier phase 2A work remains separate. These studies used synthetic numerical measurements only. The first public development export included synthetic arithmetic suffixes and diagnostic token IDs. Later exports use the numeric projection documented in the [reproduction guide](REPRODUCE-DAY.md).
+The [working paper](BLIND.md) covers 384 new assignments, all-wrong sets, counterfactual edits, an additional MoE with a failed copying screen and a dense control. The [tables](BLIND-TABLES.md) separate conditional rescues from gains and losses. See [reproduction](REPRODUCE-BLIND.md) and the [Dutch overview](BLIND-NL.md). No robust recombination advantage was established. The [retrospective audit](../natural/README.md) revisits 630 earlier GSM8K cases.
+
+## Earlier follow-ups
+
+The [earlier report](EXPERIMENTS.md) covers the template confirmation, one-token conflicts, two-view errors, response labels, source layout and a second downstream model. The [Dutch summary](DAGRESULTATEN.md) separates the three research questions. The earlier phase 2A work remains separate. These studies used synthetic numerical measurements only. The first public development export included synthetic arithmetic suffixes and diagnostic token IDs. Later exports use the numeric projection documented in the [reproduction guide](REPRODUCE-DAY.md).
 
 ## Completed initial study
 
