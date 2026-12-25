@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "study": {
+      "benchmark/runner.py": "4b5cca2abc3275e76501c4a7d7c2fa1b19baedce9e40da2e5fff8e240de5ecdd",
+      "benchmark/score.py": "f3388e59caf6f55396e831fd60e260e1c5c584c2f0d7764ce41b7afe034f077e",
+      "benchmark/cross.py": "4988e6accc46bf1e98caf82c685c2c5b4052e97c40496d005eb371720abb88a2",
+      "benchmark/PROTOCOL.md": "d3205d0f49f6c4ea028fb4cf5bf85b781401f692291148063d6e58095ca28315",
+      "benchmark/lock.py": "cd6cb246238ff4b381d800c2c54290319011360f0c5881332064ea01823bf2b9"
+    },
+    "inference": {
+      "core.py": "09f9fad588d2451d37659931f7a96a27139541e558c36816b26f96d69dcdc133",
+      "quant.py": "58bdc316756445a14b1863248b7d20b006d7184f27d35d6b4f603b58543cf405",
+      "model.py": "3c2326e88b264c072ae51a4d17c64d09e45bd1ed51dfde0d8f909e3d5830c332",
+      "requirements.lock": "0e783489c1e843cef9fe05a578ff3df870b5865bb8303cb9fdc60482ed13c852",
+      "manifest.json": "9c7ca49ecf5b1241484256fce5dc8db236b1b69cbf75a0a3e798ef94815166bd"
+    },
+    "questions_sha256": "bcdab50bf7ddb757b30d5874d785df41a11a9c4834b77c3fe99b3e25a4ce4002"
+  },
+  "utc": "2026-12-25T08:26:32.788233+00:00"
+}

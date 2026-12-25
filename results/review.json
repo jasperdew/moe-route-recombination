@@ -1,0 +1,194 @@
+[
+  {
+    "slot": "0",
+    "grade": "no",
+    "reason": "Neither current age established",
+    "id": "test-979",
+    "route": "routed",
+    "last_split": false
+  },
+  {
+    "slot": "1",
+    "grade": "no",
+    "reason": "Only weekly rates available",
+    "id": "test-1138",
+    "route": "routed",
+    "last_split": false
+  },
+  {
+    "slot": "2",
+    "grade": "yes",
+    "reason": "Age total for sisters and age of older brother in different sources",
+    "id": "test-1287",
+    "route": "routed",
+    "last_split": true
+  },
+  {
+    "slot": "3",
+    "grade": "no",
+    "reason": "No final price or discount subtotal",
+    "id": "test-246",
+    "route": "routed",
+    "last_split": false
+  },
+  {
+    "slot": "4",
+    "grade": "no",
+    "reason": "Both subtotals missing",
+    "id": "test-770",
+    "route": "ordinary",
+    "last_split": false
+  },
+  {
+    "slot": "5",
+    "grade": "no",
+    "reason": "Missing second day total",
+    "id": "test-295",
+    "route": "routed",
+    "last_split": false
+  },
+  {
+    "slot": "6",
+    "grade": "no",
+    "reason": "Annual cost only",
+    "id": "test-1217",
+    "route": "ordinary",
+    "last_split": false
+  },
+  {
+    "slot": "7",
+    "grade": "no",
+    "reason": "Cumulative value attributed to a single month",
+    "id": "test-10",
+    "route": "ordinary",
+    "last_split": true
+  },
+  {
+    "slot": "8",
+    "grade": "no",
+    "reason": "Wrong rate or inconsistent units",
+    "id": "test-683",
+    "route": "routed",
+    "last_split": true
+  },
+  {
+    "slot": "9",
+    "grade": "yes",
+    "reason": "First three daily counts and remainder of week separately supported",
+    "id": "test-1263",
+    "route": "routed",
+    "last_split": true
+  },
+  {
+    "slot": "10",
+    "grade": "no",
+    "reason": "Third leg missing",
+    "id": "test-965",
+    "route": "routed",
+    "last_split": true
+  },
+  {
+    "slot": "11",
+    "grade": "no",
+    "reason": "Applies both prices to full stock",
+    "id": "test-1302",
+    "route": "routed",
+    "last_split": false
+  },
+  {
+    "slot": "12",
+    "grade": "no",
+    "reason": "Cumulative value attributed to a single month",
+    "id": "test-10",
+    "route": "routed",
+    "last_split": true
+  },
+  {
+    "slot": "13",
+    "grade": "no",
+    "reason": "No supported oldest age",
+    "id": "test-172",
+    "route": "routed",
+    "last_split": false
+  },
+  {
+    "slot": "14",
+    "grade": "no",
+    "reason": "One source already contains both operands",
+    "id": "test-49",
+    "route": "routed",
+    "last_split": false
+  },
+  {
+    "slot": "15",
+    "grade": "no",
+    "reason": "Wrong units and price basis",
+    "id": "test-1182",
+    "route": "ordinary",
+    "last_split": true
+  },
+  {
+    "slot": "16",
+    "grade": "ambiguous",
+    "reason": "Arithmetic fragments available but bag labels conflict",
+    "id": "test-270",
+    "route": "routed",
+    "last_split": true
+  },
+  {
+    "slot": "17",
+    "grade": "no",
+    "reason": "Full stock used for each price",
+    "id": "test-5",
+    "route": "ordinary",
+    "last_split": false
+  },
+  {
+    "slot": "18",
+    "grade": "yes",
+    "reason": "Third distance and first two distances correctly separated by direction",
+    "id": "test-965",
+    "route": "ordinary",
+    "last_split": true
+  },
+  {
+    "slot": "19",
+    "grade": "no",
+    "reason": "Confuses elapsed days and play time",
+    "id": "test-803",
+    "route": "ordinary",
+    "last_split": true
+  },
+  {
+    "slot": "20",
+    "grade": "ambiguous",
+    "reason": "Correct product but describes the wrong days",
+    "id": "test-1263",
+    "route": "ordinary",
+    "last_split": true
+  },
+  {
+    "slot": "21",
+    "grade": "no",
+    "reason": "Missing available and required totals",
+    "id": "test-428",
+    "route": "ordinary",
+    "last_split": false
+  },
+  {
+    "slot": "22",
+    "grade": "no",
+    "reason": "Rent and fuel only",
+    "id": "test-177",
+    "route": "routed",
+    "last_split": false
+  },
+  {
+    "slot": "23",
+    "grade": "ambiguous",
+    "reason": "Two Saturdays replace Saturday and Sunday",
+    "id": "test-1154",
+    "route": "ordinary",
+    "last_split": true
+  }
+]

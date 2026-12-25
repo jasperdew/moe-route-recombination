@@ -1,0 +1,25 @@
+slot,grade,reason
+0,no,Neither current age established
+1,no,Only weekly rates available
+2,yes,Age total for sisters and age of older brother in different sources
+3,no,No final price or discount subtotal
+4,no,Both subtotals missing
+5,no,Missing second day total
+6,no,Annual cost only
+7,no,Cumulative value attributed to a single month
+8,no,Wrong rate or inconsistent units
+9,yes,First three daily counts and remainder of week separately supported
+10,no,Third leg missing
+11,no,Applies both prices to full stock
+12,no,Cumulative value attributed to a single month
+13,no,No supported oldest age
+14,no,One source already contains both operands
+15,no,Wrong units and price basis
+16,ambiguous,Arithmetic fragments available but bag labels conflict
+17,no,Full stock used for each price
+18,yes,Third distance and first two distances correctly separated by direction
+19,no,Confuses elapsed days and play time
+20,ambiguous,Correct product but describes the wrong days
+21,no,Missing available and required totals
+22,no,Rent and fuel only
+23,ambiguous,Two Saturdays replace Saturday and Sunday
