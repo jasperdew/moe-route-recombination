@@ -1,0 +1,5 @@
+# Secondary cross-model layout comparison
+
+Decided after the dense template and response-label checks, while the independent new Granite sample was being collected and before any of its outcome tables were available. Freeze the same 96 tasks, all targeted candidates and every one of the twelve readouts per task from [the layout test](../confirmation/PROTOCOL.md). Use the same Qwen checkpoint and settings as [the dense check](PROTOCOL.md). Only the downstream model changes. No Qwen expert selection and no claimed independent end-to-end replication.
+
+Use the same primary clean strict indicator in both layouts over all 96 items, with exact paired tests and interval. The corresponding 384 calls per layout must have equal total input and output lengths. Four extra perturbations per item assess selectivity, for a total of 1,152 calls. Only claim cross-model support if the two downstream models independently show a positive difference and each rejects at .05. The shared problems, shared upstream outputs and within-project adaptive decisions preclude treating these samples as statistically independent. Do not pool them or change any other outcome.
