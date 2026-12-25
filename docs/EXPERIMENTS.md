@@ -189,7 +189,7 @@ Before the new Granite outcome table was available, we specified a transfer of t
 
 Qwen gained 16.67 points on the clean strict comparison (16 wins, no losses, 95% interval 4.61 to 26.97, p = .000031). Granite did not reach the prespecified threshold. We cannot claim a confirmed improvement on both readers. The models shared upstream estimates, and the second reader was a dense model. This result cannot demonstrate collaboration among experts.
 
-These two readers supply complementary evidence. To test a routing claim for the dense reader, we also need the ordinary candidates under the same readout. We have kept that follow-up separate from this comparison.
+In an additional post-result control, Qwen recovered 13 ordinary Granite pairs by quantity versus one by source (descriptive p = .00183). The relevant router comparison is therefore 17 versus 13, with ten wins and six losses (p = .454). Overall exact accuracy by quantity was 83 versus 81 (p = .688). The full strict chains took 128.45 versus 128.06 active seconds including both upstream calls. The layout difference survived ordinary routing. An advantage from the router remains unestablished.
 
 ### Was a clipped candidate actually inconsistent?
 
@@ -211,12 +211,12 @@ Our narrower contribution is a paired test that tracks the fate of a numerical p
 
 ### Statistical and engineering limits
 
-The primary contrasts were defined sequentially, before collecting each new test sample. They share investigators and model choices. As an additional sensitivity check, multiplying the three project p-values by three leaves only the cutoff effect below .05. The two other adjusted p-values are .375. Exact tests condition on the number of discordant pairs. The conservative intervals subtract simultaneous 97.5% Clopper–Pearson bounds for the marginal probabilities of winning and losing. They need not invert the exact test. Independence and symmetry assumptions are approximations for these constrained, stratified tasks.
+The primary contrasts were defined sequentially, before collecting each new test sample. They share investigators and model choices. As an additional sensitivity check, multiplying the three project p-values by three leaves only the cutoff effect below .05. The two other adjusted p-values are .375. The separate downstream transfers and retrospective checks are exploratory. Exact tests condition on the number of discordant pairs. The conservative intervals subtract simultaneous 97.5% Clopper–Pearson bounds for the marginal probabilities of winning and losing. They need not invert the exact test. Independence and symmetry assumptions are approximations for these constrained, stratified tasks.
 
 Granite used the frozen [3.1 MoE 1B-A400M checkpoint](https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-instruct/tree/0da7a48b0276d500ce5922fd2b33944091fc6c09) with eight-bit expert matrices and FP16 elsewhere. [Qwen2.5 0.5B Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775) used CPU float32. A vectorized Granite implementation failed a numerical check and was retired before development. The scalar path matched all six checks. Qwen passed four prefill and four cached comparisons. Numerical portability is untested.
 
 ### Research record
 
-The public [code and protocols](https://github.com/jasperdew/moe-route-recombination) include numeric observations, paired analysis, failure cases and [reproduction commands](REPRODUCE-DAY.md). Separate AI-assisted implementations checked the same observations. These checks do not constitute independent human validation, a registered report or peer review. No paid compute was used. No data from the incomplete Phase 2A study entered these analyses.
+The public [code and protocols](https://github.com/jasperdew/moe-route-recombination) include numeric observations, paired analysis, failure cases and [reproduction commands](REPRODUCE-DAY.md). Separate AI-assisted implementations checked the same observations. These checks do not constitute independent human validation, a registered report or peer review. The 22,240 scored calls and diagnostic replays used about 94 active minutes, excluding loading, calibration, interrupted work and rest. No paid compute was used. No data from the incomplete Phase 2A study entered these analyses.
 
 The next decisive test would remove the short-source hint, counterbalance which expression is reliable, and repeat the two-source interventions on tasks whose solution cannot be obtained by a fixed selector. A mechanism claim would require stable recovery there and an advantage over ordinary sampling with a matched reader.

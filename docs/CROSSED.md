@@ -1,5 +1,7 @@
 # Which step fails when wrong answers are combined?
 
+> **Follow-up correction.** This pilot scored two digits. In the [larger study](EXPERIMENTS.md), continuing the field output resolved 1,209 of 1,212 apparent errors. The pilot cannot support a conclusion about arithmetic ability.
+
 In a 32-question pilot with one frozen Granite model, changing expert selection altered some numerical predictions but never produced a case in which only the union of wrong answers supplied both correct parts. A separate diagnostic revealed a strong dependence on how the answer was written. When both operands were supplied, the model reproduced them in two formats equally well, yet summed them correctly in 7 of 64 presentations as labeled fields and 64 of 64 as equations. This is a result about using given information. The original claim about spontaneously combining failed solutions remains unresolved.
 
 ## 1. A fixed-input test of expert dispatch

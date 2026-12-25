@@ -1,5 +1,9 @@
 # Study status
 
+## Completed follow-ups
+
+The [new report](EXPERIMENTS.md) covers the template confirmation, one-token conflicts, two-view errors, response labels, source layout and a second downstream model. The [Dutch summary](DAGRESULTATEN.md) separates the three research questions. The earlier phase 2A work remains separate. These studies used synthetic numerical measurements only. The first public development export included synthetic arithmetic suffixes and diagnostic token IDs. Later exports use the numeric projection documented in the [reproduction guide](REPRODUCE-DAY.md).
+
 ## Completed initial study
 
 The intervention retained the five highest-scoring experts and sampled three of the remaining 27 without replacement. The number of active experts stayed at eight. Across two fixed-token replays and 24 sparse layers, 380 of 384 inspected decisions differed in membership from the local deterministic top eight. All fourth attempts used normal routing with clean caches and matched sampling seeds.

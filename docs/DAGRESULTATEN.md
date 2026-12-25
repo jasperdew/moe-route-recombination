@@ -29,6 +29,10 @@ Voor elk geteld geval moesten beide getallen en het totaal kloppen bij beide bro
 
 Bij Granite is het verschil van vijf gevallen onzeker. De tweezijdige gepaarde toets geeft p = 0,125. Bij Qwen won de indeling per onderdeel zestien keer en verloor ze nooit, p = 0,000031. Het geschatte voordeel is 16,7 procentpunt met een conservatief 95%-interval van 4,6 tot 27,0 punten. Deze uitkomst geldt voor één lezer, deze opgaven en deze labels. De vooraf gestelde eis dat beide lezers een aantoonbaar voordeel moesten behalen is niet gehaald.
 
+## Hielp de router bij de betere lezer?
+
+We hebben de Qwen-proef na de eerste uitkomst herhaald met de gewone Granite-pogingen. Ook dan hielp groeperen per onderdeel, met 13 herstelgevallen tegenover 1 bij groeperen per bron. De relevante vergelijking voor de router is dus **17 tegenover 13**. Op tien opgaven won gerichte routering en op zes verloor ze. Dat verschil is onzeker (p = 0,454). De totale nauwkeurigheid in de eerste volgorde was 83 tegenover 81 van de 96 (p = 0,688). Met de eerdere berekeningen meegerekend kostten de strikte controles 128,45 en 128,06 actieve seconden.
+
 ## Vijf controleerbare voorbeelden binnen één Granite-model
 
 | Opgave | Eerste poging | Tweede poging | Goede combinatie | Totaal na weghalen van bron 1 / 2 |
@@ -50,6 +54,8 @@ Deze controle achteraf vergroot het aantal geldige herstelgevallen van 6 naar 20
 ## Kosten, uitvoering en bewijsgrenzen
 
 Beide indelingen kostten voor de strikte Granite-vergelijking ieder 576 toegerekende aanroepen, 42.048 invoerposities en 22.656 uitvoerposities. De actieve tijd bedroeg 146,21 en 146,22 seconden. Voor de twee Qwen-lezingen waren het elk 384 aanroepen boven op dezelfde kandidaatberekeningen, 31.104 invoerposities en 11.904 uitvoerposities. Dat kostte 77,95 en 78,19 seconden. In de nieuwe routerproef wisselde de expertsamenstelling bij 9.172 van de 9.216 gerichte laagkeuzes. Meer aanroepen verklaren het verschil tussen de indelingen dus niet. De langere vervolgmetingen zijn apart geboekt.
+
+In totaal omvatten de studies van deze dag 22.240 aanroepen inclusief controles en herhalingen. De opgetelde actieve tijd was ongeveer 94 minuten, exclusief laden, technische controles, onderbroken werk en rustpauzes. De extra infrastructuurkosten waren €0.
 
 Een Codex Cloud-taak kreeg geen verifieerbare startbevestiging. Parallelle AI-agents deden literatuuronderzoek, kritiek en herberekeningen. De modelmetingen draaiden lokaal, één proces tegelijk, met lage prioriteit, rustpauzes en automatische onderbreking bij drukte. Er waren geen betaalde diensten en geen GitHub Actions. De oudere fase 2A blijft onvolledig en telt niet mee. De code en de tweede implementatie controleren dezelfde meetgegevens. Er is geen externe menselijke replicatie of peerreview uitgevoerd.
 

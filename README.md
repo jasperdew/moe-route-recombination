@@ -6,9 +6,25 @@ Three attempts at the same question can each give a wrong final answer while con
 
 [English research draft](docs/Granite-MoE-research-draft.pdf) · [Nederlands rapport](docs/rapport.md) · [Reproduction guide](docs/REPRODUCE.md) · [Study status](docs/STATUS.md)
 
-## New experiment · December 2026
+## What survived a stronger test?
 
-**The model could repeat both numbers yet fail to add them.** With identical input and output token counts, Granite got 7 of 64 supplied-value presentations right using separate fields and 64 of 64 using an explicit equation. These were eight families of related prompts. The model predicted all numerical digits. This adaptive diagnostic measures the use of supplied values.
+**Two wrong attempts sometimes supplied different indispensable values.** On 96 new arithmetic problems, the same Granite model recovered six exact solutions with both source orders and loss of the answer after deleting either source. Five also passed four targeted edits. Ordinary routing recovered seven. The task explicitly said to prefer estimates from shorter calculations, which were always correct. A deterministic rule solved all 96.
+
+**The reader and layout mattered.** With identical targeted candidate estimates grouped by quantity instead of source, Qwen recovered 17 versus one (paired p = .000031). Granite recovered six versus one (p = .125). Qwen also recovered 13 versus one with ordinary upstream routing. Under the same layout, 17 targeted versus 13 ordinary recoveries did not establish a routing benefit (p = .454). We have no confirmed layout advantage across both readers. The original natural three-wrong question remains open.
+
+**The earlier format result below is superseded.** In 1,209 of 1,212 apparent field errors on new inputs, the first two digits began a correct equation. Scoring the completed line removed Granite’s apparent arithmetic advantage.
+
+[Dutch findings and five examples](docs/DAGRESULTATEN.md) · [English paper](docs/EXPERIMENTS.md) · [PDF](docs/Evidence-from-wrong-answers.pdf) · [Reproduction guide](docs/REPRODUCE-DAY.md) · [Design decisions](docs/DAGPROGRAMMA.md)
+
+Recompute the follow-up tables and run the test suites from a clean checkout with Python 3.12. This needs no credentials, accelerators, network or model downloads.
+
+```sh
+python3 paper/verify_day.py
+```
+
+## Earlier exploratory result · December 2026
+
+**The original scoring rule stopped at two digits.** With identical input and output token counts, Granite got 7 of 64 supplied-value presentations right using separate fields and 64 of 64 using an explicit equation. These were eight families of related prompts. The model predicted all numerical digits. This adaptive diagnostic measures the use of supplied values.
 
 In a separate 32-question routing pilot, no pool contained two uniquely complementary correct values. The experiment could not establish spontaneous combination of wrong answers. In a separate replay on three selected sets of wrong answers, a reviewer supplied the relevant quantities. One set passed all source-dependence checks with an explicit equation. One apparent recovery came from two errors canceling each other out.
 

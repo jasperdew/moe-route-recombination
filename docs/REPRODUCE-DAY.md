@@ -46,3 +46,48 @@ In that disposable checkout, move the archived JSON files for the specific compl
 The numerical test compares the production path with the original scalar implementation on two inputs at three consecutive blocks. Each row of sprint/numeric.json records the block, row, maximum absolute logit difference, reference and trial greedy digit, then reference and trial full-vocabulary argmax. The active engine uses scalar calls. Four calls are grouped only for checkpointing. The retired vectorized backend failed this test before any measurements. Exact reproducibility across precision modes, backends or new MLX versions is untested.
 
 The timing fields measure model and host work in a group, including any scheduled padding after line termination. They exclude explicit rest, model loading, initialization and discarded interrupted groups. The continuation is separate from the primary comparison. A matched count of input and output tokens is not a hardware FLOP measurement. A rerun may give different timings and hashes even when all text agrees.
+
+## Layout confirmation and cross-model checks
+
+Run the offline checks from the root (Python 3.12). The comparison scripts fail if any primary field disagrees. The two implementations have independent indexing, outcome rules and tests. They do share specification files and observations.
+
+```sh
+out=$(mktemp -d)
+python3 -m unittest discover -s confirmation
+python3 -m unittest discover -s external_check
+python3 replication_audit/confirmation_audit.py --historical
+python3 -m confirmation.scoring >"$out/confirmation.json"
+python3 replication_audit/confirmation_audit.py --compare "$out/confirmation.json" >"$out/confirmation-audit.json"
+python3 -m external_check.score >"$out/dense.json"
+python3 replication_audit/dense_audit.py --compare "$out/dense.json" >"$out/dense-audit.json"
+python3 -m external_check.transfer >"$out/transfer.json"
+python3 replication_audit/transfer_audit.py --compare "$out/transfer.json" >"$out/transfer-audit.json"
+python3 replication_audit/transfer_audit.py --shared
+python3 -m external_check.ordinary >"$out/ordinary.json"
+python3 replication_audit/ordinary_audit.py --compare "$out/ordinary.json" >"$out/ordinary-audit.json"
+python3 -m confirmation.continuation >"$out/continuation.json"
+python3 replication_audit/continuation_audit.py "$out/continuation.json"
+```
+
+For inference from a fresh checkout, keep all scoring outputs separate from the archive and use research/ as above. Regenerate the upstream binding data before scoring the dense label check, and regenerate confirmation data before running the final transfer. Save the original JSON files elsewhere before creating fresh exports. Dense inference requires the original binding and confirmation file names in results/. Each data file carries its own lock. The public Qwen download needs roughly 1 GB of local disk and uses HTTPS with file verification.
+
+```sh
+export TOKENIZERS_PARALLELISM=false OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+python3 -m external_check.weights cache/qwen
+python3 -m sprint.guard external_check.run "$work/dense"
+python3 -m external_check.score "$work/dense"
+python3 -m sprint.guard confirmation.execution "$work/confirmation"
+python3 -m confirmation.scoring "$work/confirmation"
+python3 -m sprint.guard external_check.transfer run "$work/transfer"
+python3 -m external_check.transfer "$work/transfer"
+python3 -m sprint.guard external_check.ordinary run "$work/ordinary"
+python3 -m external_check.ordinary "$work/ordinary"
+```
+
+The two-view, binding and confirmation drivers export only fixed numerical triples, prompt hashes, lengths, timing, seeds and routing diagnostics for synthetic inputs. Readouts do not see the original problem or proposed totals. Compare conditional and unconditional denominators separately. To rebuild the PDF, run `python3 paper/render.py` from the root with ReportLab 4.4.10 and the standard macOS supplemental Arial and Georgia fonts.
+
+## Candidate replay and one-command check
+
+After the confirmation export, `python3 -m sprint.guard confirmation.continuation run "$work/continuation"` and `python3 -m confirmation.continuation "$work/continuation"` regenerate the post hoc replay from research/. This step verifies against the archived candidate hashes and therefore requires the exact project results and matching original inference path. A fresh upstream regeneration has different timing fields and needs its own separate lock and analysis.
+
+From the root, `python3 paper/verify_day.py` runs all suites, both sets of scorers, the historical overflow check, the shared-subset analysis and the full post hoc comparison. The raw timing, memory and dispatch checks can be verified only to the extent recorded. File digests cannot prove that a third party ran the model.
