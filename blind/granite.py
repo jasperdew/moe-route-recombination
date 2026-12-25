@@ -2,7 +2,7 @@
 from blind.scoring import *
 from divergence.execution import model,changes
 from sprint.run import sample,save
-import time,os
+import time,os,re
 FILE=ROOT/'results/blind-granite.json'
 def keys(q,k):
  i=int(k[1]) if k in CANDS else 3

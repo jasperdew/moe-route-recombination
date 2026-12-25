@@ -16,3 +16,12 @@ class Granite(unittest.TestCase):
   self.assertEqual(render(q,'C0',p),read(change(q,0),p['R']))
  def test_exact(self):
   with self.assertRaises((ValueError,AssertionError)):validate([],[])
+ def test_complete_row(self):
+  q=draw()[0];p={a:['11']*3 for a in 'ORSP'}
+  from unittest.mock import patch
+  def record(k):
+   s,r=keys(q,k)
+   return dict(pred='11',out=12,prompt=digest(render(q,k,p).encode()),seed=s,route=r if indices(k) else None,
+               trace=[],changed=0,raw=100,inp=100,prob=[.2,.3],seconds=1.)
+  with patch('blind.granite.changes',return_value=0):
+   validate([q],[dict(id=q['id'],calls={k:record(k) for k in todo(q,False)})])

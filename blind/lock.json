@@ -2,7 +2,7 @@
   "files": {
     "blind/PROTOCOL.md": "33cabd2c41bad95c4644869b6cd37693a40cf195fc6433f07e3b4cdad290ebf5",
     "blind/design.py": "172bbb8b692a076c736223101e59e970cb7dd362c6be4a05c32dc3016eea86f1",
-    "blind/granite.py": "c036737afcbf0c4015d8f0e53657b8d7b5c5f70c5bb0f561235f36460c88bb78",
+    "blind/granite.py": "50a8dbf520ec0ec52614ffc2d1ec2a1fb25466ca07d8d1973eb64c580e0836d6",
     "blind/scoring.py": "241e4f5498cdecbe8090fd82db3c54e56ce088e1cb88d1d81d49a2c01cec53ef",
     "divergence/execution.py": "375a73ddf6b56033d9c49c6623886ea7f1d0707add3586b00437090146fa9ccb",
     "research/core.py": "09f9fad588d2451d37659931f7a96a27139541e558c36816b26f96d69dcdc133",
