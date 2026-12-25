@@ -52,6 +52,9 @@ def layouts(tok):
  assert all(len(plans[m])==31 for m in read_modes())
  assert sum(a!=b for a,b in zip(plans['row.short.fwd'],plans['row.given.fwd']))==2
  return plans
+def expression(s):
+ m=re.fullmatch(r'(?:\s*\+\s*([0-9]{1,3})\s*=\s*([0-9]{1,3}))?\s*[.!]?',s.strip())
+ return 'invalid' if not m else ([int(m[1]),int(m[2])] if m[1] else [])
 def decode(model,tok,unit,plans):
  import torch
  start=time.monotonic();mode=unit[0]['mode'];frame=plans[mode];n=len(unit)
@@ -83,8 +86,7 @@ def decode(model,tok,unit,plans):
  records=[]
  for j,r in enumerate(unit):
   s,ended=cut(tok.decode(tails[j],skip_special_tokens=False))
-  m=re.fullmatch(r'(?:\s*\+\s*([0-9]{1,3})\s*=\s*([0-9]{1,3}))?\s*[.!]?',s)
-  expr='invalid' if not m else ([int(m[1]),int(m[2])] if m[1] else [])
+  expr=expression(s)
   records.append(dict(id=r['id'],digits=digits[j],expression=expr,ended=ended,count=len(tails[j])))
  return dict(records=records,out=len(frame),prefill=prefill,seconds=seconds,with_tail=time.monotonic()-start)
 def calibration(model,tok):

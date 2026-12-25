@@ -19,3 +19,7 @@ class Check(unittest.TestCase):
   self.assertEqual(cut(' + 12 = 34<|im_end|>'),(' + 12 = 34',True))
   self.assertEqual(cut(' + 12 = 34\n\nAfter'),(' + 12 = 34',True))
   self.assertEqual(cut(' + 12 = 34'),(' + 12 = 34',False))
+ def test_projection(self):
+  self.assertEqual(expression(' .  '),[])
+  self.assertEqual(expression(' + 52 = 67.  '),[52,67])
+  self.assertEqual(expression(' + 52 = 67x'),'invalid')
