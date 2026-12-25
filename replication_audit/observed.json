@@ -1,0 +1,212 @@
+{
+  "bridge": {
+    "equation": {
+      "calls": 36,
+      "consistent": 20,
+      "correct": 15,
+      "seconds": 23.24436262343079,
+      "strict": 1
+    },
+    "fields": {
+      "calls": 36,
+      "consistent": 0,
+      "correct": 0,
+      "seconds": 23.11929079052061,
+      "strict": 0
+    }
+  },
+  "crossed": {
+    "arms": {
+      "all": {
+        "by_field": 8,
+        "by_field_seconds": 124.26791384047829,
+        "by_source": 9,
+        "by_source_seconds": 128.82028800644912,
+        "conflict": 8,
+        "conflict_seconds": 124.29001275612973,
+        "coverage": 9,
+        "inp": 13116,
+        "opportunity": 0,
+        "out": 6236,
+        "padded": 13116,
+        "rescued_www": 0,
+        "separate": 0,
+        "www": 23
+      },
+      "ordinary": {
+        "by_field": 8,
+        "by_field_seconds": 118.8727727890946,
+        "by_source": 9,
+        "by_source_seconds": 121.92455053864978,
+        "conflict": 8,
+        "conflict_seconds": 120.80230453936383,
+        "coverage": 10,
+        "inp": 13116,
+        "opportunity": 0,
+        "out": 6236,
+        "padded": 13116,
+        "rescued_www": 0,
+        "separate": 0,
+        "www": 22
+      },
+      "sham": {
+        "by_field": 8,
+        "by_field_seconds": 122.04856136906892,
+        "by_source": 10,
+        "by_source_seconds": 119.36575591308065,
+        "conflict": 8,
+        "conflict_seconds": 122.27316083037294,
+        "coverage": 10,
+        "inp": 13116,
+        "opportunity": 0,
+        "out": 6236,
+        "padded": 13116,
+        "rescued_www": 1,
+        "separate": 0,
+        "www": 22
+      },
+      "target": {
+        "by_field": 8,
+        "by_field_seconds": 121.38647991069593,
+        "by_source": 9,
+        "by_source_seconds": 121.53632982890122,
+        "conflict": 8,
+        "conflict_seconds": 121.49777578446083,
+        "coverage": 9,
+        "inp": 13116,
+        "opportunity": 0,
+        "out": 6236,
+        "padded": 13116,
+        "rescued_www": 0,
+        "separate": 0,
+        "www": 23
+      }
+    },
+    "cancellations": [
+      [
+        "q3",
+        "sham_by_source",
+        [
+          32,
+          20
+        ],
+        [
+          24,
+          28
+        ]
+      ]
+    ],
+    "changed_targets": {
+      "changed": 11,
+      "improved": 0,
+      "worsened": 4
+    },
+    "controls": {
+      "copy": 95,
+      "correct": 1
+    },
+    "different_source_hits": 0,
+    "inventory": {
+      "calls": 704,
+      "consistent": 704,
+      "fresh_correct": 5,
+      "seconds": 701.8534037463833
+    },
+    "operand_pairs": 87,
+    "source_vs_fresh": {
+      "all": {
+        "losses": 0,
+        "p": 0.125,
+        "wins": 4
+      },
+      "ordinary": {
+        "losses": 0,
+        "p": 0.125,
+        "wins": 4
+      },
+      "sham": {
+        "losses": 0,
+        "p": 0.0625,
+        "wins": 5
+      },
+      "target": {
+        "losses": 0,
+        "p": 0.125,
+        "wins": 4
+      }
+    }
+  },
+  "format": {
+    "by_frame": {
+      "early": {
+        "both": 0,
+        "calls": 88,
+        "copied": 63,
+        "copy_A": 52,
+        "correct": 1,
+        "seconds": 39.59238895517774,
+        "strict": 0
+      },
+      "equation": {
+        "both": 8,
+        "calls": 88,
+        "copied": 0,
+        "copy_A": 0,
+        "correct": 64,
+        "correct_order": 48,
+        "extracted": 64,
+        "seconds": 39.7512570398394,
+        "strict": 8
+      },
+      "fields": {
+        "both": 0,
+        "calls": 88,
+        "copied": 57,
+        "copy_A": 57,
+        "correct": 7,
+        "correct_order": 64,
+        "extracted": 64,
+        "seconds": 39.81122137675993,
+        "strict": 0
+      }
+    },
+    "by_order": {
+      "fields_hits_0": 1,
+      "fields_hits_1": 6
+    },
+    "losses": 0,
+    "same_order": [
+      48,
+      48,
+      3
+    ],
+    "strict_p": 0.0078125,
+    "wins": 8
+  },
+  "overlap": {
+    "correct": {
+      "equation": 40,
+      "fields": 6
+    },
+    "families_retained": 5,
+    "losses": 0,
+    "ordered_repeats": [],
+    "presentations_retained": 40,
+    "sensitivity_strict_p": 0.0625,
+    "unordered_repeats": [
+      [
+        54,
+        24
+      ],
+      [
+        32,
+        46
+      ],
+      [
+        49,
+        31
+      ]
+    ],
+    "wins": 5
+  }
+}
