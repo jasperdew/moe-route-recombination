@@ -1,0 +1,219 @@
+{
+  "n": 1056,
+  "results": {
+    "contrasts": {
+      "complete": {
+        "a": 24,
+        "b": 24,
+        "ci": [
+          -16.688570980489747,
+          16.688570980489747
+        ],
+        "losses": 0,
+        "n": 24,
+        "p": 1.0,
+        "pp": 0.0,
+        "wins": 0
+      },
+      "continued": {
+        "a": 12,
+        "b": 23,
+        "ci": [
+          -73.24255560386726,
+          -2.9117303204813982
+        ],
+        "losses": 12,
+        "n": 24,
+        "p": 0.00341796875,
+        "pp": -45.833333333333336,
+        "wins": 1
+      },
+      "crossed": {
+        "a": 24,
+        "b": 0,
+        "ci": [
+          66.6228580390205,
+          100.0
+        ],
+        "losses": 0,
+        "n": 24,
+        "p": 1.1920928955078125e-07,
+        "pp": 100.0,
+        "wins": 24
+      },
+      "strict": {
+        "a": 24,
+        "b": 0,
+        "ci": [
+          66.6228580390205,
+          100.0
+        ],
+        "losses": 0,
+        "n": 24,
+        "p": 1.1920928955078125e-07,
+        "pp": 100.0,
+        "wins": 24
+      }
+    },
+    "gate": true,
+    "modes": {
+      "eq": {
+        "complete": 24,
+        "continued": 12,
+        "copy": 0,
+        "copy_a_error": 0,
+        "crossed": 24,
+        "ended": 192,
+        "explicit_correct": 0,
+        "extended": 192,
+        "extract": 192,
+        "greedy_digit": 192,
+        "ordered": 181,
+        "parsed": 192,
+        "recovered": 0,
+        "right": 192,
+        "strict": 24
+      },
+      "fields": {
+        "complete": 24,
+        "continued": 23,
+        "copy": 158,
+        "copy_a_error": 158,
+        "crossed": 0,
+        "ended": 192,
+        "explicit_correct": 158,
+        "extended": 192,
+        "extract": 192,
+        "greedy_digit": 192,
+        "ordered": 192,
+        "parsed": 192,
+        "recovered": 158,
+        "right": 34,
+        "strict": 0
+      },
+      "pipe": {
+        "complete": 22,
+        "continued": 7,
+        "copy": 1,
+        "copy_a_error": 1,
+        "crossed": 21,
+        "ended": 192,
+        "explicit_correct": 1,
+        "extended": 190,
+        "extract": 192,
+        "greedy_digit": 192,
+        "ordered": 181,
+        "parsed": 191,
+        "recovered": 1,
+        "right": 189,
+        "strict": 21
+      },
+      "word": {
+        "complete": 24,
+        "continued": 6,
+        "copy": 0,
+        "copy_a_error": 0,
+        "crossed": 24,
+        "ended": 192,
+        "explicit_correct": 0,
+        "extended": 192,
+        "extract": 192,
+        "greedy_digit": 192,
+        "ordered": 181,
+        "parsed": 192,
+        "recovered": 0,
+        "right": 192,
+        "strict": 24
+      }
+    },
+    "styles": [
+      {
+        "a": 8,
+        "b": 0,
+        "ci": [
+          15.649496754324188,
+          100.0
+        ],
+        "losses": 0,
+        "n": 8,
+        "p": 0.0078125,
+        "pp": 100.0,
+        "wins": 8
+      },
+      {
+        "a": 8,
+        "b": 0,
+        "ci": [
+          15.649496754324188,
+          100.0
+        ],
+        "losses": 0,
+        "n": 8,
+        "p": 0.0078125,
+        "pp": 100.0,
+        "wins": 8
+      },
+      {
+        "a": 8,
+        "b": 0,
+        "ci": [
+          15.649496754324188,
+          100.0
+        ],
+        "losses": 0,
+        "n": 8,
+        "p": 0.0078125,
+        "pp": 100.0,
+        "wins": 8
+      }
+    ],
+    "without_inventory_gold": {
+      "a": 24,
+      "b": 0,
+      "ci": [
+        66.6228580390205,
+        100.0
+      ],
+      "losses": 0,
+      "n": 24,
+      "p": 1.1920928955078125e-07,
+      "pp": 100.0,
+      "wins": 24
+    }
+  },
+  "stage": "dev",
+  "timing": {
+    "eq": {
+      "calls": 264,
+      "frame_tokens": 4488,
+      "peak": 1664405230,
+      "prompt_tokens": 15392,
+      "seconds": 78.2388501628302,
+      "with_tail": 83.11363824945875
+    },
+    "fields": {
+      "calls": 264,
+      "frame_tokens": 4488,
+      "peak": 1664405230,
+      "prompt_tokens": 15392,
+      "seconds": 75.93475654069334,
+      "with_tail": 113.19174799975008
+    },
+    "pipe": {
+      "calls": 264,
+      "frame_tokens": 4488,
+      "peak": 1664405230,
+      "prompt_tokens": 15392,
+      "seconds": 77.13626591884531,
+      "with_tail": 83.1953755801078
+    },
+    "word": {
+      "calls": 264,
+      "frame_tokens": 4488,
+      "peak": 1664405230,
+      "prompt_tokens": 15392,
+      "seconds": 79.57216699840501,
+      "with_tail": 84.96426945761777
+    }
+  }
+}

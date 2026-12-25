@@ -22,3 +22,10 @@ On unseen families, use a common instruction compatible with both outputs. Compa
 Cross a source edit with an independent edit to the written operand. In conflicting trials, score how often the answer follows each of the two predicted totals or neither. Treat this as a sensitivity test since an edit can create an unnatural prefix. Repeat across models and operations before generalizing.
 
 Keep [edited-note transfer](CROSSED.md#5-replaying-evidence-from-real-wrong-answers) separate from autonomous discovery. Estimate the frequency of eligible pools and successful recoveries over **all** assigned problems per routing strategy. Conditioning only on eligible pools can compare different problems across strategies. With zero eligible pools in the 32-question pilot, conditional success is undefined.
+
+## Additional scope check after seeing the two-view development pattern
+
+On 25 December 2026 we searched for role and filler binding, label copying, retrieval order, and truncation in mathematical evaluation. Two further primary reports narrow the claim.
+
+- [Wessel and Hönig, How Language Models Combine Multiple Binding Mechanisms](https://arxiv.org/abs/2612.33725) (20 December, abstract) distinguish positional, lexical and reflexive retrieval and intervene on residual subspaces. A preference for one row or a response to a label is consistent with known mechanisms. Our intervention cannot identify a subspace or an attention head.
+- [Who Thinks Best Depends on How Long You Let Them](https://arxiv.org/abs/2608.12150) (abstract) reports model rankings that depend on the generation budget. The narrow contribution here is to track an individual prefix through a validated equation while holding its sampled digits fixed, paired with a separate cross-source selection test.

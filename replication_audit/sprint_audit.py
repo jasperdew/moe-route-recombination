@@ -166,15 +166,22 @@ def validate_data(lock, data, jobs):
                     "Input length changes across frames")
             require(re.fullmatch("[0-9]{6}",r["digits"]) and r["digits"].startswith(j["force"]),
                     "Digit count or forced prefix "+idx)
-            tokens, tail = r["next_ids"],r["tail_ids"]
-            require(len(tokens)==6 and 1<=len(tail)<=12 and
-                    all(type(x) is int and x>=0 for x in tokens+tail), "Bad token ids "+idx)
-            require(type(r["ended"]) is bool and isinstance(r["tail"],str)
-                    and "\n" not in r["tail"] and "<|end_of_text|>" not in r["tail"],
-                    "Bad continuation "+idx)
-            require(not set(tail[:-1]) & {0,203} and
-                    (r["ended"] or (len(tail)==12 and tail[-1] not in (0,203))),
-                    "Stop marker mismatch "+idx)
+            if data.get("schema")=="numeric-v1":
+                require(type(r["ended"]) is bool and type(r["top_digit"]) is bool and type(r["top_match"]) is bool,"Invalid diagnostic")
+                require(1<=r["tail_count"]<=12 and (r["ended"] or r["tail_count"]==12),"Bad suffix length")
+                e=r["expression"]
+                require(e=="invalid" or e==[] or (isinstance(e,list) and len(e)==2 and all(type(k) is int and 0<=k<=999 for k in e)),"Invalid arithmetic projection")
+                r=dict(r,tail="?" if e=="invalid" else (f" + {e[0]} = {e[1]}" if e else ""))
+            else:
+                tokens, tail = r["next_ids"],r["tail_ids"]
+                require(len(tokens)==6 and 1<=len(tail)<=12 and
+                        all(type(x) is int and x>=0 for x in tokens+tail), "Bad token ids "+idx)
+                require(type(r["ended"]) is bool and isinstance(r["tail"],str)
+                        and "\n" not in r["tail"] and "<|end_of_text|>" not in r["tail"],
+                        "Bad continuation "+idx)
+                require(not set(tail[:-1]) & {0,203} and
+                        (r["ended"] or (len(tail)==12 and tail[-1] not in (0,203))),
+                        "Stop marker mismatch "+idx)
             records[idx] = r
         require(len(formats)==1, "Combined unlike grammars in one batch")
     require(records.keys()==grid.keys(), "Incomplete coverage")
@@ -243,7 +250,7 @@ def family(targets, records):
         if cell.isnumeric():
             components.update(right=t==a+b,extended=final==a+b,extract=match,
                               ordered=(x,y)==(a,b),copy=t in (a,b),copy_a_error=t==a,
-                              ended=rec["ended"],greedy_digit=34<=rec["next_ids"][4]<=43,
+                              ended=rec["ended"],greedy_digit=rec["top_digit"] if "top_digit" in rec else 34<=rec["next_ids"][4]<=43,
                               explicit_correct=final==a+b and "+" in rec["tail"],
                               parsed=final is not None,
                               recovered=t!=a+b and final==a+b,lost=t==a+b and final!=a+b)

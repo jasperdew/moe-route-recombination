@@ -1,0 +1,157 @@
+{
+  "n": 1056,
+  "results": {
+    "base": {
+      "eq": {
+        "continued_diff": 0,
+        "continued_sum": 96,
+        "diff": 0,
+        "sum": 96
+      },
+      "minus": {
+        "continued_diff": 96,
+        "continued_sum": 0,
+        "diff": 96,
+        "sum": 0
+      },
+      "pipe": {
+        "continued_diff": 0,
+        "continued_sum": 96,
+        "diff": 0,
+        "sum": 96
+      },
+      "word": {
+        "continued_diff": 0,
+        "continued_sum": 96,
+        "diff": 0,
+        "sum": 96
+      }
+    },
+    "contrasts": {
+      "eq_pipe": {
+        "a": 96,
+        "b": 96,
+        "ci": [
+          -4.46199989415399,
+          4.46199989415399
+        ],
+        "losses": 0,
+        "n": 96,
+        "p": 1.0,
+        "pp": 0.0,
+        "wins": 0
+      },
+      "eq_word": {
+        "a": 96,
+        "b": 96,
+        "ci": [
+          -4.46199989415399,
+          4.46199989415399
+        ],
+        "losses": 0,
+        "n": 96,
+        "p": 1.0,
+        "pp": 0.0,
+        "wins": 0
+      },
+      "minus_eq": {
+        "a": 96,
+        "b": 0,
+        "ci": [
+          91.07600021169202,
+          100.0
+        ],
+        "losses": 0,
+        "n": 96,
+        "p": 2.524354896707238e-29,
+        "pp": 100.0,
+        "wins": 96
+      }
+    },
+    "edit": {
+      "source": {
+        "agreement": 0,
+        "neither": 0,
+        "source": 0,
+        "written": 96
+      },
+      "together": {
+        "agreement": 96,
+        "neither": 0,
+        "source": 0,
+        "written": 0
+      },
+      "written": {
+        "agreement": 0,
+        "neither": 0,
+        "source": 0,
+        "written": 96
+      }
+    },
+    "request": {
+      "eq": {
+        "continued_diff": 0,
+        "continued_sum": 96,
+        "diff": 0,
+        "sum": 96
+      },
+      "minus": {
+        "continued_diff": 96,
+        "continued_sum": 0,
+        "diff": 96,
+        "sum": 0
+      },
+      "pipe": {
+        "continued_diff": 10,
+        "continued_sum": 75,
+        "diff": 10,
+        "sum": 75
+      },
+      "word": {
+        "continued_diff": 0,
+        "continued_sum": 96,
+        "diff": 0,
+        "sum": 96
+      }
+    },
+    "switch": {
+      "base": 96,
+      "request": 96
+    }
+  },
+  "stage": "sign",
+  "timing": {
+    "eq": {
+      "calls": 480,
+      "frame_tokens": 8160,
+      "peak": 1634106750,
+      "prompt_tokens": 21120,
+      "seconds": 60.93881316506304,
+      "with_tail": 64.67186882998794
+    },
+    "minus": {
+      "calls": 192,
+      "frame_tokens": 3264,
+      "peak": 1634106750,
+      "prompt_tokens": 8448,
+      "seconds": 24.50689091696404,
+      "with_tail": 26.024841878097504
+    },
+    "pipe": {
+      "calls": 192,
+      "frame_tokens": 3264,
+      "peak": 1634106750,
+      "prompt_tokens": 8448,
+      "seconds": 24.29060924728401,
+      "with_tail": 26.46083957911469
+    },
+    "word": {
+      "calls": 192,
+      "frame_tokens": 3264,
+      "peak": 1634106750,
+      "prompt_tokens": 8448,
+      "seconds": 24.73978675203398,
+      "with_tail": 26.2445947881788
+    }
+  }
+}
