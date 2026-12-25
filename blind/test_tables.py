@@ -26,3 +26,10 @@ class Analysis(unittest.TestCase):
  def test_cost(self):
   costs={k:dict(calls=2,inp=14,out=4,seconds=.1) for k in ['o0','o1','o2','N','F']}
   self.assertEqual(bill(costs,costs,'N','F'),dict(calls=8,inp=56,out=16,seconds=.4))
+ def test_random_reassembly(self):
+  self.assertEqual(paths('12',['13','22','32']),2)
+  self.assertEqual(paths('12',['12']*3),9)
+  self.assertEqual(paths('12',['11']*3),0)
+  p=distribution([0,2,9])
+  self.assertEqual(len(p),4)
+  for a,b in zip(p,[0,7/9,2/9,0]):self.assertAlmostEqual(a,b)

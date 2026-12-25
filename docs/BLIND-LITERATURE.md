@@ -31,3 +31,7 @@ The tasks cover **set intersection**, **earliest feasible slot** and **two-recor
 | [Microsoft Phi-tiny-MoE-instruct](https://huggingface.co/microsoft/Phi-tiny-MoE-instruct) | 3.8B total, 1.1B active. Exceeds the preferred total size. |
 
 These are feasibility checks based on model documentation. Speed, checkpoint compatibility and empirical capability require separate measurements.
+
+## What is already known about interventions inside an MoE?
+
+[Chen et al., Expert-Sample](https://arxiv.org/abs/2602.02443) already preserve high-confidence expert choices and sample the tail. They report gains on pass-at-n and verified selection. [Chen et al., Risa](https://arxiv.org/abs/2608.22191) use router signals during exploration and commitment and to select a patch. [Wang et al., Routes of Reasoning](https://arxiv.org/abs/2611.05919) study behavior prediction and control with router signals. These abstract-level checks further narrow the contribution. Neither varying experts nor using divergence and convergence is a priority claim here. Our specific test asks whether the reader needs **different wrong sources** on the same item, with evidence availability, task edits and opportunity costs recorded separately.

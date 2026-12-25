@@ -39,6 +39,24 @@ def projections(model,d):
   ps=granite.pools(v) if model=='granite' else transfer.families(model,src[q['id']],v)
   yield q,v,ps
 
+def paths(g,p):
+ """Count equally likely ordered source pairs, allowing the same source twice."""
+ assert len(p)==3
+ return sum(a[0]+b[1]==g for a in p for b in p)
+def distribution(counts):
+ """Conditional distribution for independent uniform draws on the recorded pools."""
+ vec=[1.]
+ for count in counts:
+  w=count/9
+  vec=[(1-w)*a+w*b for a,b in zip(vec+[0.],[0.]+vec)]
+ return vec
+def quantile(prob,level):
+ c=0.
+ for j,p in enumerate(prob):
+  c+=p
+  if c>=level:return j
+ raise ValueError(level)
+
 def make():
  emit=[];put=emit.append
  def table(head,rows):
@@ -86,6 +104,15 @@ def make():
    r=[t[prefix+k] for k in ['recovered','reversed','dependent','edited','strong','specific']]
    rows.append([a,t[a+'_wrong'],t[a+'_opportunity'],*r,f'{upper(r[-1],384)*100:.2f}%'])
   table('Family Wrong Split Recovered Order Dependent Edited Strong Specific U95'.split(),rows)
+  put('### A reader that guesses from the columns\n')
+  put('This exploratory baseline was added after the Granite results. Independently sample a uniformly random entry from each column, allowing both entries to come from the same proposal. The expected number correct sums products of the two empirical frequencies. The central 95% range comes from exact convolution conditional on the displayed pools. It describes random choices on these fixed tasks, not uncertainty over tasks. A real user cannot know which pools qualify as split.\n')
+  rows=[]
+  for a in names:
+   for subset in ('all','split'):
+    subset_rows=[(truth(q),p[a],v[a]) for q,v,p in obs if subset=='all' or category(truth(q),p[a])==subset]
+    counts=[paths(g,p) for g,p,r in subset_rows];dist=distribution(counts)
+    rows.append([a,subset,len(counts),sum(g==r for g,p,r in subset_rows),f'{sum(counts)/9:.2f}',f'{quantile(dist,.025)} to {quantile(dist,.975)}',sum(r in p for g,p,r in subset_rows)])
+  table(['Family','Stratum','Tasks','Reader','Random mean','Random range','Output matches a proposal'],rows)
   put('### Charged four-call budgets\n')
   put('Every policy pays for three estimates even when the last call cannot see them. The masked and padded controls below use the same proposals as the adjacent readout. Time is summed active seconds, with batch costs divided over examples. The estimates reuse measurements. They omit setup, intentional waits, calibration and diagnostics. Mixed-model totals count tokens from different vocabularies.\n')
   rows=[]
