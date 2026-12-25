@@ -30,19 +30,22 @@ def check(k,values):
  success={key:int(values[key])==val for key,(_,val) in variants(k).items()}
  hit=all(success[key] for key in success if key.startswith(('base','rev')))
  return dict(baseline=success['base00'],correct_of_eight=sum(success[key] for key in success if key.startswith(('base','rev'))),both_orders=hit,strict=hit and success['foil'] and not any(success[j] for j in ('dropA','dropB','neither')))
+def output_frame(width):
+ def fields(enc,only,problem=None):
+  return [('fixed',t) for t in enc('Answer = ')]+[('sum',None)]*width
+ return fields
+
 def run(out):
  from benchmark import runner
  from quant import Compact,mx
  runner.deadline=time.monotonic()+180
  runner.safe()
  m=Compact();runner.m=m;runner.mx=mx
- def fields(enc,only):
-  return [('fixed',t) for t in enc('Answer = ')]+[('sum',None)]*width
  # Only this separate process changes field width. The frozen study never imports this file.
- runner.frame=fields
  results={}
  for k in CASES:
   width=CASES[k][0];v=variants(k);rows={}
+  runner.frame=output_frame(width)
   goal=max(len(m.encode(p)) for p,_ in v.values())
   for label in random.Random(seed('positions',k)).sample(list(v),len(v)):
    p,_=v[label]

@@ -1,0 +1,11 @@
+# Does an explicit addition scaffold change the diagnostic?
+
+This is an adaptive follow-up. In the first artificial positive control, an answer-only numeric continuation copied an input in 95 of 96 complete presentations. Separately, summing repeated predictions in the inventory task appeared easy. These tasks have many other differences. Use new operand pairs, the same prompt and three answer frames to test a specific alternative explanation.
+
+Use all eight pairs in format_probe.py. Each pair is crossed independently with +3 and +5 in both source orders. Also change one irrelevant value, omit A, and omit B at the original setting. Total 264 calls. No reranking or extra verification pass. Each frame samples six digits in one ordinary call with the same seed within a family and the same prefill and generated lengths. Field labels are fixed. Leading line breaks on shorter frames equalize lengths. All numeric values in the assistant response are sampled by the model. The two late-answer formats put the last pair of digits in exactly the same positions.
+
+- Early answer uses Sum, A, B and scores the first two digits. This is a copying diagnostic with two unused fields after the answer.
+- Late answer uses A, B, Sum and scores the final two digits.
+- Equation uses Sum = __ + __ = __ and scores the final two digits. Neither operand is filled by the program.
+
+Primary comparison for this diagnostic is strict family success for equation versus late answer, not the easier early-answer contrast. Strict means all eight combinations and orders correct, invariance to the irrelevant change and no recovery of the original answer after either omission. Count all families and report exact paired discordance. Also count presentation accuracy, operand recovery irrespective of ordering and copying. The eight families are the units. No confirmatory inference or model generalization. Fixed frames vary label semantics and newline placement as well as operator marks. These are supplied scalar values, not autonomous wrong solutions. Keep results separate from the locked pilot. Stop on technical or resource failure, preserving complete families. No score inspection before all families are saved.

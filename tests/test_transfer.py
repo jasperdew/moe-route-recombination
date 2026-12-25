@@ -19,3 +19,5 @@ class Transfer(unittest.TestCase):
   self.assertTrue(check(1263,t)['strict'])
   t['rev11']+=1
   self.assertFalse(check(1263,t)['strict'])
+ def test_three_argument_frame(self):
+  self.assertEqual(len(output_frame(3)(list,True,None)),len("Answer = ")+3)
